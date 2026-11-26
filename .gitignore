@@ -1,0 +1,29 @@
+# Secrets: never commit. Copy .env.example to .env and fill it in locally.
+.env
+.env.*
+!.env.example
+
+# Crawled documents, caches and lead exports (~2 GB, contain company contact data).
+# Regenerate with radar/run_pilot.sh; share lead files through ClickUp, not git.
+data/*
+!data/reference/
+data/reference/*
+!data/reference/hessen_planning_index.json
+
+# Generated SQL seeds contain lead contact data; regenerate with build_pilot_leads.py / seed_db.py.
+db/seed*.sql
+
+# Internal client documents (meeting transcripts, briefs, reports)
+*.docx
+*.pdf
+*.xlsx
+*.fods
+
+# Python / OS / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

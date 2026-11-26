@@ -1,0 +1,30 @@
+{
+  "_about": "Property portals for the marketing check (radar/check_marketing.py). Every portal is searched through web search. 'api' needs a partner contract and credentials in .env. 'direct' only re-opens listing URLs the search returned, obeys robots.txt and stops at any bot challenge; it is off unless enabled here AND --direct is passed. robots_txt notes: checked 2026-11-17.",
+  "direct_user_agent": "ExposeProfiLeadRadar/0.1 (marketing-status check; low volume)",
+  "direct_delay_seconds": 5,
+  "portals": [
+    {"id": "immoscout24", "name": "ImmoScout24", "country": "DE", "domain": "immobilienscout24.de",
+     "api": {"status": "partner contract needed", "env": ["IS24_CONSUMER_KEY", "IS24_CONSUMER_SECRET"]},
+     "direct": {"enabled": false, "robots_txt": "200; listings not disallowed for *; AI crawlers named separately", "terms": "scraping forbidden in terms"}},
+    {"id": "immowelt", "name": "Immowelt", "country": "DE", "domain": "immowelt.de",
+     "direct": {"enabled": false, "robots_txt": "200; listings not disallowed for *; AI crawlers named separately", "terms": "scraping forbidden in terms"}},
+    {"id": "kleinanzeigen", "name": "Kleinanzeigen", "country": "DE", "domain": "kleinanzeigen.de",
+     "direct": {"enabled": false, "robots_txt": "200; /ad/ disallowed", "terms": "scraping forbidden in terms"}},
+    {"id": "ohne-makler", "name": "Ohne-Makler", "country": "DE", "domain": "ohne-makler.net",
+     "direct": {"enabled": false, "robots_txt": "200; /immobilie/list/ and /ad/ disallowed"}},
+    {"id": "wohnungsboerse", "name": "Wohnungsbörse", "country": "DE", "domain": "wohnungsboerse.net",
+     "direct": {"enabled": false, "robots_txt": "301 redirect, not checked further"}},
+    {"id": "sparkasse", "name": "Sparkassen-Immobilien", "country": "DE", "domain": "immobilien.sparkasse.de",
+     "direct": {"enabled": false, "robots_txt": "200; allow /"}},
+    {"id": "neubaukompass", "name": "NeubauKompass", "country": "DE", "domain": "neubaukompass.de",
+     "direct": {"enabled": false, "robots_txt": "200; project pages not disallowed for *; PDFs disallowed"}},
+    {"id": "willhaben", "name": "willhaben", "country": "AT", "domain": "willhaben.at",
+     "direct": {"enabled": false, "robots_txt": "200; search parameters disallowed"}},
+    {"id": "immoscout24-at", "name": "ImmoScout24 Austria", "country": "AT", "domain": "immobilienscout24.at",
+     "direct": {"enabled": false, "robots_txt": "200; allow /"}},
+    {"id": "homegate", "name": "Homegate", "country": "CH", "domain": "homegate.ch",
+     "direct": {"enabled": false, "robots_txt": "403 bot challenge; do not fetch directly"}},
+    {"id": "immoscout24-ch", "name": "ImmoScout24 Switzerland", "country": "CH", "domain": "immoscout24.ch",
+     "direct": {"enabled": false, "robots_txt": "403 bot challenge; do not fetch directly"}}
+  ]
+}

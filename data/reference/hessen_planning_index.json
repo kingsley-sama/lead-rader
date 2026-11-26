@@ -1,0 +1,2537 @@
+{
+ "_about": "Hessen state planning portal A-Z (bauleitplanung.hessen.de/bebauungsplaene-in-hessen-a-z), fetched 2026-11-17. Per municipality: link to plans in progress, plans in force, homepage, geoportal.",
+ "municipalities": {
+  "Aarbergen": {
+   "in_progress": "https://www.aarbergen.de/bauen-und-planen/regionalplanung-bauleitplanung/bauleitplaene-im-verfahren/",
+   "in_force": "https://www.aarbergen.de/bauen-und-planen/regionalplanung-bauleitplanung/bebauungsplaene/",
+   "homepage": "https://www.aarbergen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=430251,5561931,440255,5570291"
+  },
+  "Abtsteinach": {
+   "in_progress": "https://www.abtsteinach.de/rathaus-politik/veroeffentlichungen/amtliche-bekanntmachungen/",
+   "in_force": "https://buergergis.kreis-bergstrasse.de",
+   "homepage": "https://www.abtsteinach.de",
+   "geoportal": null
+  },
+  "Ahnatal": {
+   "in_progress": "https://www.ahnatal.de/planung-bauen-umwelt/bebauungsplaene",
+   "in_force": "https://www.ahnatal.de/planung-bauen-umwelt/bebauungsplaene",
+   "homepage": "https://www.ahnatal.de",
+   "geoportal": null
+  },
+  "Alheim": {
+   "in_progress": "https://www.alheim.de/buergerservice/aktuelles",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-alheim.html",
+   "homepage": "http://www.alheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42328&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=539990,5647890,552846,5658938"
+  },
+  "Allendorf (Eder) (Bromskirchen)": {
+   "in_progress": "https://www.allendorf-eder.de/leben-in-allendorf/bauen/bauleitplaene/",
+   "in_force": "https://www.gdi-nordhessen.de/de/blp_allendorf_eder.html",
+   "homepage": "http://www.allendorf-eder.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47322&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465078,5650250,481808,5661530"
+  },
+  "Allendorf (Lumda)": {
+   "in_progress": "https://www.allendorf-lda.de/aktuelles/bauleitplanung.html",
+   "in_force": "https://www.allendorf-lda.de/aktuelles/bauleitplanung.html",
+   "homepage": "https://www.allendorf-lda.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55260&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=484433,5610482,490383,5617344"
+  },
+  "Alsbach-Hähnlein": {
+   "in_progress": "https://www.alsbach-haehnlein.de/rathaus-service/steuern-satzungen/satzungen-der-gemeinde",
+   "in_force": "https://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=2",
+   "homepage": "https://www.alsbach-haehnlein.de/startseite",
+   "geoportal": null
+  },
+  "Alsfeld": {
+   "in_progress": "https://www.alsfeld.de/leben/planen-bauen-wohnen/bauen/aktuelle-bauleitplanverfahren/",
+   "in_force": "https://www.alsfeld.de/leben/planen-bauen-wohnen/bauen/rechtskraeftige-bauleitplaene/",
+   "homepage": "https://www.alsfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER%5bid%5d=59950&LAYER%5bvisible%5d=1&LAYER%5bquerylayer%5d=1&ZOOM=512056,5616273,532524,5630569"
+  },
+  "Altenstadt": {
+   "in_progress": "https://www.altenstadt.de/leben-in-altenstadt/bauen-in-altenstadt/bauleitplanung/laufende-bauleitplanverfahren/",
+   "in_force": "https://altenstadt.maps.arcgis.com/apps/webappviewer/index.html?id=289134bddc8f412ca46b77dc1d0fec35",
+   "homepage": "http://www.altenstadt.de/",
+   "geoportal": null
+  },
+  "Amöneburg": {
+   "in_progress": "https://www.amoeneburg.de/bekanntmachungen/index.php",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene",
+   "homepage": "https://www.amoeneburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52272&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490445,5619274,498601,5629900"
+  },
+  "Angelburg": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.angelburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52281&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=457237,5626595,462742,5631870"
+  },
+  "Antrifttal": {
+   "in_progress": "https://www.antrifttal.de/news/index.php?rubrik=367",
+   "in_force": "https://www.antrifttal.de/seite/525101/rechtskr%C3%A4ftige-bauleitpl%C3%A4ne.html",
+   "homepage": "https://www.antrifttal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52563&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=510170,5623136,517098,5631668"
+  },
+  "Automatische Bewegung stoppen": {
+   "in_progress": "https://www.vellmar.de/Bauen-und-Wohnen/Bauleitplanung.htm",
+   "in_force": "https://www.vellmar.de/Stadt-Info/Bauen-und-Wohnen/Bebauungsplaene.htm",
+   "homepage": "https://www.vellmar.de/",
+   "geoportal": null
+  },
+  "Aßlar": {
+   "in_progress": "https://www.asslar.de/amtliches/",
+   "in_force": "https://www.asslar.de/wirtschaft-in-asslar/bebauungsplane-der-stadt-aszlar/",
+   "homepage": "https://www.asslar.de/",
+   "geoportal": null
+  },
+  "Babenhausen": {
+   "in_progress": "https://www.babenhausen.de/bauen-planen-und-umwelt/bebauungsplaene/beteiligung-der-oeffentlichkeit/",
+   "in_force": "https://www.babenhausen.de/bauen-planen-und-umwelt/bebauungsplaene/bebauungsplaene-mit-rechtskraft/",
+   "homepage": "https://www.babenhausen.de/",
+   "geoportal": null
+  },
+  "Bad Arolsen": {
+   "in_progress": "https://www.bad-arolsen.de/leben-wohnen/wohnen-bauen/bauleitplanung/",
+   "in_force": "https://www.bad-arolsen.de/leben-wohnen/wohnen-bauen/bauleitplanung/",
+   "homepage": "https://www.bad-arolsen.de/de/index.php",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47440&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=494303,5679592,508983,5699696"
+  },
+  "Bad Camberg": {
+   "in_progress": "https://www.bad-camberg.de/bauen-umwelt-wirtschaft/stadtplanung/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.bad-camberg.de/bauen-umwelt-wirtschaft/stadtplanung/bebauungsplaene/",
+   "homepage": "https://www.bad-camberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=444486,5568209,454780,5576696"
+  },
+  "Bad Emstal": {
+   "in_progress": "https://www.bad-emstal.de/buergerorientiert/aktuelles/bekanntmachungen/",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=503848.3909%2C5670284. 1889%2C529248.4417%2C5683407.5485%2C25832",
+   "homepage": "https://www.bad-emstal.de/",
+   "geoportal": null
+  },
+  "Bad Endbach": {
+   "in_progress": "https://www.rathaus-bad-endbach.de/rathaus-politik/service/bauleitplanung/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene",
+   "homepage": "https://www.bad-endbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52284&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=460070,5619071,466499,5629450"
+  },
+  "Bad Hersfeld": {
+   "in_progress": "https://www.bad-hersfeld.de/verwaltung/amtliche-bekanntmachungen.html",
+   "in_force": "https://www.bad-hersfeld.de/stadtplanung/bebauungsplaene.html",
+   "homepage": "https://www.bad-hersfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42112&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=543119,5629287,558313,5639984"
+  },
+  "Bad Homburg v.d. Höhe": {
+   "in_progress": "https://www.bad-homburg.de/leben-in-bad-homburg/planen-bauen-wohnen/index.php",
+   "in_force": "https://www.bad-homburg.de/de/stadt/planen-und-bauen/bebauungsplaene",
+   "homepage": "https://www.bad-homburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=464070,5560967,479483,5569245"
+  },
+  "Bad Karlshafen": {
+   "in_progress": "https://www.bad-karlshafen.de/rathaus-verwaltung/gruppentrenner/amtliche-bekanntmachungen",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=526517.3877%2C5718311.12 18%2C534645.4039%2C5722671.4638%2C25832",
+   "homepage": "http://www.bad-karlshafen.de/",
+   "geoportal": null
+  },
+  "Bad König": {
+   "in_progress": "https://www.badkoenig.de/rathaus-service/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://buergergis.odenwaldkreis.de/",
+   "homepage": "https://www.badkoenig.de/",
+   "geoportal": null
+  },
+  "Bad Nauheim": {
+   "in_progress": "https://www.bad-nauheim.de/bplanver",
+   "in_force": "http://www.bad-nauheim.de/bplanrecht",
+   "homepage": "http://www.bad-nauheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=479353,5576689,485510,5584443"
+  },
+  "Bad Orb": {
+   "in_progress": "https://stadt-bad-orb.de/Rathaus-Politik/Ämterinfos/Bauamt/Bauen-Planen/Bebauungspläne/",
+   "in_force": "https://stadt-bad-orb.de/Rathaus-Politik/Ämterinfos/Bauamt/Bauen-Planen/Bebauungspläne/",
+   "homepage": "https://stadt-bad-orb.de/index.php",
+   "geoportal": null
+  },
+  "Bad Salzschlirf": {
+   "in_progress": "https://www.badsalzschlirf.de/aktuelles/amtl-bekanntmachungen/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=45904&center=538332,5608194&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.badsalzschlirf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=61403&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=532938,5606609,538916,5612600"
+  },
+  "Bad Schwalbach": {
+   "in_progress": "https://www.bad-schwalbach.de/buergerservice-rathaus/aktuelles/oeffentliche-bekanntmachungen/bauen-planen/",
+   "in_force": "https://www.bad-schwalbach.de/rathaus-buerger/aus-dem-rathaus/bauen-planen/bebauungsplaene/",
+   "homepage": "https://www.bad-schwalbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=425381,5549669,435870,5558844"
+  },
+  "Bad Soden Salmünster": {
+   "in_progress": "https://www.badsoden-salmuenster.de/rathaus-verwaltung/aktuelles",
+   "in_force": "https://www.badsoden-salmuenster.de/bauen-wirtschaft",
+   "homepage": "http://www.badsoden-salmuenster.de/",
+   "geoportal": null
+  },
+  "Bad Soden am Taunus": {
+   "in_progress": "https://www.bad-soden.de/fuer-die-buerger/bebauungsplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.bad-soden.de/fuer-die-buerger/bebauungsplaene/",
+   "homepage": "https://www.bad-soden.de/",
+   "geoportal": null
+  },
+  "Bad Sooden-Allendorf": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.bad-sooden-allendorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=43418&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=559419,5675671,573967,5685988"
+  },
+  "Bad Vilbel": {
+   "in_progress": "https://www.bad-vilbel.de/wirtschaft-mobilitaet/bauen/bebauungsplaene/oeffentliche-auslegung/",
+   "in_force": "https://www.bad-vilbel.de/wirtschaft-mobilitaet/bauen/bebauungsplaene/",
+   "homepage": "http://www.bad-vilbel.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=478722,5556699,485201,5563444"
+  },
+  "Bad Wildungen": {
+   "in_progress": "https://www.bad-wildungen.de/stadtverwaltung/bekanntmachung-ausschreibung/",
+   "in_force": "https://www.bad-wildungen.de/stadtverwaltung/was-erledige-ich-wo/bebauungsplaene/",
+   "homepage": "https://www.bad-wildungen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47537&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=496934,5652961,515523,5665942"
+  },
+  "Bad Zwesten": {
+   "in_progress": "https://www.badzwesten.de/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.badzwesten.de/leben-wohnen/bauplaetze-bodenrichtwerte-wasserhaerte/bebauungsplaene/",
+   "homepage": "http://www.bad-zwesten.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42429&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=506724,5651681,515079,5660607"
+  },
+  "Battenberg (Eder)": {
+   "in_progress": null,
+   "in_force": "https://www.battenberg-eder.de/dienstleistung/anzeigen/id/28573/bebauungspl%C3%A4ne.html",
+   "homepage": "https://www.battenberg-eder.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47671&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465217,5644571,479883,5658522"
+  },
+  "Baunatal": {
+   "in_progress": "https://baunatal.de/de/aktuelles/amtliche-bekanntmachungen/index.php",
+   "in_force": "https://baunatal.de/de/unsere-stadt/bauen-und-wohnen/bauen-und-wohnen/bebauungsplaene.php",
+   "homepage": "https://www.baunatal.de/de/index.php",
+   "geoportal": null
+  },
+  "Bebra": {
+   "in_progress": "https://www.bebra.de/rathaus-politik/veroeffentlichungen/amtliche-bekanntmachungen/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-bebra.html",
+   "homepage": "https://www.bebra.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42246&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=549495,5640272,564564,5654845"
+  },
+  "Bensheim": {
+   "in_progress": "https://bensheim.de/leben-in-bensheim/bauen-stadtplanung/aktuelle-bauleitplanung/",
+   "in_force": "https://bensheim.de/leben-in-bensheim/bauen-stadtplanung/aktuelle-bauleitplanung/",
+   "homepage": "http://www.bensheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=467091,5500141,479332,5508713"
+  },
+  "Berkatal": {
+   "in_progress": "https://www.berkatal.de/bekanntmachungen/index.php",
+   "in_force": "http://www.berkatal.de/seite/338206/bebauungspläne-der-gemeinde-berkatal.html",
+   "homepage": "https://www.berkatal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=38854&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=559444,5674674,568360,5678878"
+  },
+  "Beselich": {
+   "in_progress": "https://www.beselich.de/papierkram-erledigen/ihre-verwaltung/aktuelles-und-amtliche-bekanntmachungen/",
+   "in_force": "https://www.beselich.de/papierkram-erledigen/alles-rund-um-s-bauen/flaechennutzungs-und-bebauungsplaene/",
+   "homepage": "https://www.beselich.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=436214,5586511,444315,5594518"
+  },
+  "Biblis": {
+   "in_progress": null,
+   "in_force": "https://www.kreis-bergstrasse.de/staticsite/staticsite.php?menuid=109",
+   "homepage": "http://www.gemeinde-biblis.de/",
+   "geoportal": null
+  },
+  "Bickenbach": {
+   "in_progress": "http://www.bickenbach-bergstrasse.de/de/amtliche-bekanntmachungen/?navid=513598513598",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=2",
+   "homepage": "https://www.bickenbach-bergstrasse.de/",
+   "geoportal": null
+  },
+  "Biebergemünd": {
+   "in_progress": "https://www.biebergemuend.de/seite/de/spessart/031:3852/tn_3852/Bauleitplanung.html",
+   "in_force": "https://www.biebergemuend.de/seite/de/spessart/031:3852/tn_3852/Bauleitplanung.html",
+   "homepage": "https://www.biebergemuend.de/",
+   "geoportal": null
+  },
+  "Biebertal": {
+   "in_progress": "https://www.biebertal.de/wohnen-tourismus/wohnen-und-bauen/bauleitplanung/",
+   "in_force": "https://www.biebertal.de/wohnen-tourismus/wohnen-und-bauen/bebauungsplaene/",
+   "homepage": "https://www.biebertal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57626&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465997,5605759,473626,5616452"
+  },
+  "Biebesheim am Rhein": {
+   "in_progress": "https://www.biebesheim-am-rhein.de/seite/de/rhein/4356/-/Bebauungsplaene_im_Verfahren.html",
+   "in_force": "https://www.biebesheim-am-rhein.de/seite/de/rhein/4302/-/Bebauungsplaene_rechtskraeftig.html",
+   "homepage": "http://www.biebesheim.de/",
+   "geoportal": null
+  },
+  "Biedenkopf": {
+   "in_progress": "https://www.biedenkopf.de/de/rathaus/leben-in-biedenkopf/bauen/bauleitplanung.php#anchor_4b54df85_Accordion-Bebauungsplaene-in-Aufstellung",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene",
+   "homepage": "https://www.biedenkopf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52295&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=459149,5634749,474404,5646589"
+  },
+  "Birkenau": {
+   "in_progress": "https://www.birkenau.de/unsere-gemeinde/bauen-wohnen/bebauungsplaene",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&client=flex",
+   "homepage": "https://www.birkenau.de/",
+   "geoportal": null
+  },
+  "Birstein": {
+   "in_progress": "https://www.birstein.de/seite/de/vogelsberg/0175:4650/tn_4650/Laufende_Bauleitplanverfahren.html",
+   "in_force": "https://www.birstein.de/seite/de/vogelsberg/0175:2196/tn_2196/Bebauungsplaene.html",
+   "homepage": "https://www.birstein.de/seite/de/vogelsberg/02/WB/Herzlich_Willkommen.html",
+   "geoportal": null
+  },
+  "Bischoffen": {
+   "in_progress": "https://www.bischoffen.de/aktuelles/amtliche-bekanntmachungen/bebauungsplaene/",
+   "in_force": "https://www.bischoffen.de/verwaltung-politik/sonstiges/formulare-und-downloads/bebauungsplaene/",
+   "homepage": "https://www.bischoffen.de",
+   "geoportal": null
+  },
+  "Bischofsheim": {
+   "in_progress": "https://bischofsheim.de/startseite/oeffentliche-bekanntmachungen.html",
+   "in_force": "https://bischofsheim.de/rathaus-und-politik/uebersicht-der-verwaltung/fachbereich-bauen-und-bauhof/fachdienst-bauen/bebauungsplaene.html",
+   "homepage": "https://www.bischofsheim.de/",
+   "geoportal": null
+  },
+  "Borken": {
+   "in_progress": "https://www.borken-hessen.de/wohnen-leben/bauen-und-wohnen/bauleitplanung/",
+   "in_force": "https://www.geoportalnordhessen.de/de/bplaene-schwalm-eder.html",
+   "homepage": "http://www.borken-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42483&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=513558,5648452,525559,5661279"
+  },
+  "Brachttal": {
+   "in_progress": "https://www.brachttal.de/rathaus-buergerschaft/aktuelles/",
+   "in_force": "https://www.brachttal.de/leben-wohnen/bebauungsplaene/",
+   "homepage": "https://www.brachttal.de/",
+   "geoportal": null
+  },
+  "Braunfels": {
+   "in_progress": "https://www.braunfels.de/seite/d1/stadt/514/-/Amtliche_Bekanntmachungen.html",
+   "in_force": null,
+   "homepage": "https://www.braunfels.de/",
+   "geoportal": null
+  },
+  "Brechen": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.gemeinde-brechen.de/",
+   "geoportal": null
+  },
+  "Breidenbach": {
+   "in_progress": "https://www.breidenbach.de/",
+   "in_force": null,
+   "homepage": "https://www.breidenbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52308&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=454578,5632236,465296,5639889"
+  },
+  "Breitenbach am Herzberg": {
+   "in_progress": "https://www.breitenbach-am-herzberg.de/seite/501076/bebauungspl%C3%A4ne-im-verfahren.html",
+   "in_force": "https://www.breitenbach-am-herzberg.de/seite/501073/bebauungspl%C3%A4ne-rechtskr%C3%A4ftig.html",
+   "homepage": "https://www.breitenbach-am-herzberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=38885&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=530519,5620449,539504,5629483"
+  },
+  "Breitscheid": {
+   "in_progress": "https://www.gemeinde-breitscheid.de/rathaus-politik/verwaltung/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.gemeinde-breitscheid.de/gewerbe-bauen/bauen-wohnen/",
+   "homepage": "https://www.gemeinde-breitscheid.de/",
+   "geoportal": null
+  },
+  "Brensbach": {
+   "in_progress": "https://www.brensbach.de/rathaus/bauleitplanung/",
+   "in_force": "https://www.brensbach.de/rathaus/bauleitplanung/",
+   "homepage": "https://www.brensbach.de/",
+   "geoportal": null
+  },
+  "Breuberg": {
+   "in_progress": "https://www.breuberg.de/rathaus/bekanntmachungen/bebauungsplaene/",
+   "in_force": "https://buergergis.odenwaldkreis.de/",
+   "homepage": "https://www.breuberg.de/",
+   "geoportal": null
+  },
+  "Breuna": {
+   "in_progress": "https://www.breuna.de/rathaus/aktuelles/amtliche-bekanntmachungen-2025/",
+   "in_force": null,
+   "homepage": "http://www.breuna.de/",
+   "geoportal": null
+  },
+  "Brombachtal": {
+   "in_progress": "https://www.brombachtal.de/index_main.php?unid=2067&websiteid=standard",
+   "in_force": "https://buergergis.odenwaldkreis.de/",
+   "homepage": "https://www.brombachtal.de/",
+   "geoportal": null
+  },
+  "Bruchköbel": {
+   "in_progress": "https://www.bruchkoebel.de/rathaus-politik/aemter-und-institutionen/leistung-detail/dienstleistung/bauleitplanungen",
+   "in_force": "https://www.bruchkoebel.de/buergerservice-rathaus/leistungen/leistung-detail/auskuenfte-aus-den-bebauungsplaenen/?L=0Aromag%2705c1%3FcHash%3Dcd66b9b2429103da05be646762438a47&cHash=f2967985b5e928a3c555fef7076ffe9",
+   "homepage": "https://www.bruchkoebel.de/",
+   "geoportal": null
+  },
+  "Burghaun": {
+   "in_progress": "https://www.burghaun.de/bauen-wirtschaft/bauen/bauleitplanung/",
+   "in_force": "https://www.burghaun.de/bauen-wirtschaft/bauen/bebauungsplaene/",
+   "homepage": "https://www.burghaun.de/",
+   "geoportal": null
+  },
+  "Burgwald": {
+   "in_progress": "https://www.burgwald.de/Rathaus-Politik/Amtl-Bekanntmachungen/",
+   "in_force": "https://www.burgwald.de/Wohnen-Leben-Bauen/Bauen-und-Wohnen/Bauleitpl%C3%A4ne/",
+   "homepage": "https://www.burgwald.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47756&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=479290,5647164,491675,5654253"
+  },
+  "Buseck": {
+   "in_progress": "https://www.buseck.de/gemeinde-leben/wohnen-bauen/bauleitplanverfahren",
+   "in_force": "https://www.buseck.de/gemeinde-leben/wohnen-bauen/bebauungsplaene",
+   "homepage": "http://www.buseck.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55371&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=481002,5601854,490147,5610780"
+  },
+  "Butzbach": {
+   "in_progress": "https://stadt-butzbach.de/themen/bebauungsplaene/",
+   "in_force": "https://stadt-butzbach.de/themen/bebauungsplaene/",
+   "homepage": "http://www.stadt-butzbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465468,5579593,481316,5592643"
+  },
+  "Büdingen": {
+   "in_progress": "http://offenlage.stadt-buedingen.de/",
+   "in_force": "http://b-plan.stadt-buedingen.de/",
+   "homepage": "https://www.stadt-buedingen.de/",
+   "geoportal": null
+  },
+  "Bürstadt": {
+   "in_progress": "https://www.buerstadt.de/de/rathaus-politik/rathausservice/bebauungsplaene-brb/im-verfahren",
+   "in_force": "https://buergergis.kreis-bergstrasse.de/EXTERN/synserver?project=BuergerGIS&client=flexjs",
+   "homepage": "https://www.buerstadt.de/de/startseite",
+   "geoportal": null
+  },
+  "Büttelborn": {
+   "in_progress": "https://www.buettelborn.de/standort/bauen/bebauungsplaene/",
+   "in_force": "https://www.buettelborn.de/standort/bauen/bebauungsplaene/",
+   "homepage": "https://www.buettelborn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55105&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=463816,5524558,469683,5533206"
+  },
+  "Calden": {
+   "in_progress": "https://www.calden.de/bauen/bebauungsplaene-fnp/",
+   "in_force": "https://www.calden.de/bauen/bebauungsplaene-fnp/",
+   "homepage": "https://www.calden.de/",
+   "geoportal": null
+  },
+  "Cornberg": {
+   "in_progress": "https://www.staufenberg.de/seite/de/stadt/4940/-/Amtliche_Bekanntmachungen.html",
+   "in_force": null,
+   "homepage": "https://www.cornberg.de/",
+   "geoportal": null
+  },
+  "Cölbe": {
+   "in_progress": "https://www.coelbe.de/bauen-wohnen-arbeiten/bauen/bauleitplanung/laufende-bauleitplanverfahren/",
+   "in_force": "https://www.coelbe.de/bauen-wohnen-arbeiten/bauen/bauleitplanung/",
+   "homepage": "https://www.coelbe.de/",
+   "geoportal": null
+  },
+  "Darmstadt": {
+   "in_progress": "https://www.darmstadt.de/bauleitplan",
+   "in_force": "https://stadtatlas.darmstadt.de/bplan.html",
+   "homepage": "http://www.darmstadt.de/",
+   "geoportal": null
+  },
+  "Dautphetal": {
+   "in_progress": "https://www.dautphetal.de/rathaus-politik/bauen-gewerbe/bauleitplaene/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534007",
+   "homepage": "http://www.dautphetal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52329&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=463414,5627278,474139,5638979"
+  },
+  "Dieburg": {
+   "in_progress": "https://www.dieburg.de/",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=2",
+   "homepage": "https://www.dieburg.de/",
+   "geoportal": null
+  },
+  "Diemelsee": {
+   "in_progress": "https://gemeinde-diemelsee.de/amtliche-bekanntmachungen/",
+   "in_force": "https://gemeinde-diemelsee.de/baugebiete/",
+   "homepage": "https://www.gemeinde-diemelsee.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47809&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=475883,5682362,495701,5693524"
+  },
+  "Diemelstadt": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.diemelstadt.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47885&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=492383,5698074,506416,5707534"
+  },
+  "Dietzenbach": {
+   "in_progress": "https://www.dietzenbach.de/Wirtschaft-Stadtentwicklung/Bauen-Wohnen/Bauleitplanung/Aktuelle-Offenlagen",
+   "in_force": "https://dietzenbach.maps.arcgis.com/apps/webappviewer/index.html?id=c5acfb2f84a74bf0b2c381f09e1fdae1",
+   "homepage": "http://www.dietzenbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56859&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=481917,5536716,487583,5543018"
+  },
+  "Dietzhölztal": {
+   "in_progress": "http://www.dietzhoelztal.de/pages/bauleitplanung/bekanntmachungen.php",
+   "in_force": "http://www.dietzhoelztal.de/pages/bauleitplanung/bebauungs--und-flaechennutzungsplaene.php",
+   "homepage": "http://www.dietzhoelztal.de/",
+   "geoportal": null
+  },
+  "Dillenburg": {
+   "in_progress": "https://www.dillenburg.de/bauleitplanverfahren/",
+   "in_force": "https://iwebgis.com/dillenburg/buergergis",
+   "homepage": "https://www.dillenburg.de/",
+   "geoportal": null
+  },
+  "Dipperz": {
+   "in_progress": "https://www.dipperz.de/content/wohnbaugebiet/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=28714&center=558158,5598708&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.dipperz.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=61525&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=554165,5594994,562236,5602385"
+  },
+  "Dornburg": {
+   "in_progress": "https://www.gemeinde-dornburg.de/bauen-wirtschaft-klimaschutz/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.gemeinde-dornburg.de/bauen-wirtschaft-klimaschutz/bebauungsplaene/",
+   "homepage": "https://www.gemeinde-dornburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=427553,5591232,434167,5601015"
+  },
+  "Dreieich": {
+   "in_progress": "https://www.dreieich.de/zukunft-leben/planen-bauen-wohnen/planen-und-bauen/bebauungsplaene/",
+   "in_force": "https://www.dreieich.de/zukunft-leben/planen-bauen-wohnen/planen-und-bauen/bebauungsplaene/",
+   "homepage": "http://www.dreieich.de/",
+   "geoportal": null
+  },
+  "Driedorf": {
+   "in_progress": "https://www.driedorf.de/aktuell.html",
+   "in_force": "https://www.driedorf.de/bauleitplanung.html",
+   "homepage": "https://www.driedorf.de/",
+   "geoportal": null
+  },
+  "Ebersburg": {
+   "in_progress": "https://www.ebersburg.de/seite/764378/bauleitplanung.html",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=49476&center=555652,5590244&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.ebersburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=61607&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=552540,5585272,560638,5594736"
+  },
+  "Ebsdorfergrund": {
+   "in_progress": "https://www.ebsdorfergrund.de/offenlage-bebauungsplaene-2/",
+   "in_force": "https://ebsdorfergrund.de/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.ebsdorfergrund.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52337&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=482270,5615096,494290,5626163"
+  },
+  "Echzell": {
+   "in_progress": "https://www.echzell.de/leben-wohnen/bauen-mieten-pachten/bebauungsplaene/",
+   "in_force": "https://www.echzell.de/leben-wohnen/bauen-mieten-pachten/bebauungsplaene/",
+   "homepage": "http://www.echzell.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=488555,5578236,496971,5585301"
+  },
+  "Edermünde": {
+   "in_progress": "https://edermuende.de/amtliche-bekanntmachungen/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-edermuende.html",
+   "homepage": "https://www.edermuende.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=51004&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=522776,5670827,532650,5678525"
+  },
+  "Edertal": {
+   "in_progress": "https://www.edertal.de/de/leben-im-edertal/bauen-und-planen/bebauungsplaene.php",
+   "in_force": "https://www.edertal.de/de/leben-im-edertal/bauen-und-planen/bebauungsplaene.php",
+   "homepage": "https://www.edertal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=47955&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=496981,5661936,514560,5674301"
+  },
+  "Egelsbach": {
+   "in_progress": null,
+   "in_force": "https://buergergis.kreis-offenbach.de/apps/bplan/bplan_online.htm",
+   "homepage": "https://www.egelsbach.de/",
+   "geoportal": null
+  },
+  "Ehrenberg": {
+   "in_progress": "https://ehrenberg-rhoen.de/rathaus/oeffentliche-bekanntmachungen",
+   "in_force": "https://www.isp-gmbh.eu/geoportal/mapper.html?gui=lkr_fulda&site=ehrenberg",
+   "homepage": "http://ehrenberg-rhoen.de/",
+   "geoportal": null
+  },
+  "Ehringshausen": {
+   "in_progress": "https://www.ehringshausen.de/rathaus-politik/bauen/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.ehringshausen.de/rathaus-politik/bauen/bebauungsplaene/",
+   "homepage": "https://www.ehringshausen.de/",
+   "geoportal": null
+  },
+  "Eichenzell": {
+   "in_progress": "https://he.bauleitplanung-online.de/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/ClientWebApp/legend?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.00&scale=2135&center=550913,5587274",
+   "homepage": "https://www.eichenzell.de/",
+   "geoportal": null
+  },
+  "Einhausen": {
+   "in_progress": "https://www.einhausen.de/index.php?id=112",
+   "in_force": "https://www.einhausen.de/index.php?id=119",
+   "homepage": "http://www.einhausen.de/",
+   "geoportal": null
+  },
+  "Eiterfeld": {
+   "in_progress": "https://www.eiterfeld.de/rathaus/aktuelle-bauleitplanung/index.html",
+   "in_force": "https://www.isp-gmbh.eu/geoportal/mapper.html?gui=lkr_fulda&site=eiterfeld",
+   "homepage": "https://www.eiterfeld.de/",
+   "geoportal": null
+  },
+  "Elbtal": {
+   "in_progress": "https://www.gemeinde-elbtal.de/bauen-wirtschaft/beteiligungsverfahren",
+   "in_force": "https://www.gemeinde-elbtal.de/bauen-wirtschaft/bebauungsplaene",
+   "homepage": "https://www.gemeinde-elbtal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=431928,5592488,434914,5598172"
+  },
+  "Eltville am Rhein": {
+   "in_progress": "https://www.eltville.de/leben-wohnen/bauen-wohnen/bebauungsplaene/",
+   "in_force": "https://www.eltville.de/leben-wohnen/bauen-wohnen/bebauungsplaene/rechtskraeftige-bebauungsplaene/",
+   "homepage": "http://www.eltville.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=428637,5539625,439714,5549602"
+  },
+  "Elz": {
+   "in_progress": "https://www.elz.de/rathaus/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": null,
+   "homepage": "https://www.elz.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=426390,5583647,432861,5588604"
+  },
+  "Eppertshausen": {
+   "in_progress": "https://www.eppertshausen.de/gewerbe-bauen/bauleitplanung",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=5&x=488881,43&y=5532944,81",
+   "homepage": "https://www.eppertshausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55108&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=482524,5531498,491860,5534589"
+  },
+  "Eppstein": {
+   "in_progress": "https://www.eppstein.de/de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.eppstein.de/de/rathaus-politik/verwaltung/bauen/bauen-und-planen/",
+   "homepage": "http://www.eppstein.de/",
+   "geoportal": null
+  },
+  "Erbach": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.erbach.de/",
+   "geoportal": null
+  },
+  "Erlensee": {
+   "in_progress": "https://www.erlensee.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen-der-stadt-erlensee/",
+   "in_force": "https://www.erlensee.de/bauen-wirtschaft/bauen/bebauungsplaene/",
+   "homepage": "https://www.erlensee.de/",
+   "geoportal": null
+  },
+  "Erzhausen": {
+   "in_progress": "https://www.erzhausen.de/rathaus-buerger/verwaltung/amtliche-bekanntmachungen/",
+   "in_force": "https://www.erzhausen.de/wohnen-infrastruktur/infrastruktur/bauleitplanung/",
+   "homepage": "http://www.erzhausen.eu/",
+   "geoportal": null
+  },
+  "Eschborn": {
+   "in_progress": "https://www.eschborn.de/leben-in-eschborn/planen-bauen-und-wohnen/oeffentliche-auslegungen-von-bebauungsplaenen",
+   "in_force": "https://www.eschborn.de/wirtschaft/publikationen-downloads/bebauungsplaene-bodenrichtwerte",
+   "homepage": "https://www.eschborn.de/",
+   "geoportal": null
+  },
+  "Eschenburg": {
+   "in_progress": "https://www.gemeinde-eschenburg.de/leben-und-wohnen/bauleitplanung/",
+   "in_force": "https://eschenburg.maps.arcgis.com/apps/webappviewer/index.html?id=ea1ac4c69fb742e986981ea188425acf",
+   "homepage": "https://www.gemeinde-eschenburg.de/",
+   "geoportal": null
+  },
+  "Eschwege": {
+   "in_progress": "https://www.eschwege.de/stadt/rathaus/stadtverwaltung/bekanntmachungen/bekanntmachungen-bauangelegenheiten.php",
+   "in_force": "http://www.geoportal.hessen.de/portal/karten.html?WMC=1070",
+   "homepage": "http://www.eschwege.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=38978&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=566467,5664863,578987,5677128"
+  },
+  "Espenau": {
+   "in_progress": "https://daten.verwaltungsportal.de/dateien//publicizing/7/8/9/8/1/Amtliche_Bekanntmachung_Offenlage.pdf",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=528301.5243%2C5691928.1809%2C536429.5406%2C5695537.1047%2C25832",
+   "homepage": "https://www.gemeinde-espenau.de/",
+   "geoportal": null
+  },
+  "Feldatal": {
+   "in_progress": "https://www.feldatal.de/bauen-wohnen/bauleitplanung/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.feldatal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57014&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=507382,5604182,517292,5614460"
+  },
+  "Felsberg": {
+   "in_progress": "https://www.felsberg.de/Leben-in-Felsberg/Bauen-und-Wohnen-1/Bauleitplanung.htm?",
+   "in_force": "https://www.felsberg.de/Stadt-Info-1/Bauen-und-Wohnen-1/Bebauungsplaene-1.htm?",
+   "homepage": "http://www.felsberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39149&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=525388,5658193,537620,5671799"
+  },
+  "Fernwald": {
+   "in_progress": "https://www.fernwald.de/aktuelles/amtliche-bekanntmachungen/bekanntmachung-der-bauleitplaene-im-verfahren/",
+   "in_force": null,
+   "homepage": "http://www.fernwald.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55960&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=481548,5597654,487529,5604644"
+  },
+  "Fischbachtal": {
+   "in_progress": "https://www.fischbachtal.de/rathaus/rathausnachrichten/",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5",
+   "homepage": "https://www.fischbachtal.de/",
+   "geoportal": null
+  },
+  "Flieden": {
+   "in_progress": "https://www.flieden.de/rathaus-politik/amtliche-bekanntmachungen/",
+   "in_force": "https://www.flieden.de/bauen-wirtschaft/bauen/bebauungsplaene/",
+   "homepage": "http://www.flieden.de/",
+   "geoportal": null
+  },
+  "Florstadt": {
+   "in_progress": "https://www.florstadt.de/rathaus-politik/aktuelles/bebauungsplaene-im-verfahren/",
+   "in_force": "https://gis.wetterau.de/GISWetterau/synserver?client=core&project=GISBPlan&x=490692,55&y=5577788,65&scale=300000",
+   "homepage": "https://www.florstadt.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=486977,5570825,498714,5578118"
+  },
+  "Flörsbachtal": {
+   "in_progress": null,
+   "in_force": "https://www.floersbachtal.de/seite/de/gemeinde/1691/-/Floersbach.html",
+   "homepage": "https://www.floersbachtal.de/",
+   "geoportal": null
+  },
+  "Flörsheim am Main": {
+   "in_progress": "https://www.floersheim-main.de/B%C3%BCrgerservice/Stadtverwaltung/Amtliche-Bekanntmachungen/",
+   "in_force": "https://www.floersheim-main.de/B%C3%BCrgerservice/Ortsrecht-und-Satzungen/Bebauungspl%C3%A4ne/",
+   "homepage": "https://www.floersheim-main.de/",
+   "geoportal": null
+  },
+  "Frankenau": {
+   "in_progress": "https://www.frankenau.de/bekanntmachungen/index.php",
+   "in_force": "https://www.frankenau.de/seite/178700/bauen-wohnen.html",
+   "homepage": "https://www.frankenau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48019&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=488519,5656054,499590,5667324"
+  },
+  "Frankenberg (Eder)": {
+   "in_progress": "https://www.frankenberg.de/stadt-rathaus/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.frankenberg.de/leben-in-frankenberg/bauen-wohnen/bebauungsplaene/",
+   "homepage": "https://www.frankenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=50959&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=476211,5651857,494831,5663797"
+  },
+  "Frankfurt am Main": {
+   "in_progress": "http://www.stadtplanungsamt-frankfurt.de/beteiligungsverfahren",
+   "in_force": "https://planas.frankfurt.de/?l=bplan_rv%2Cbplan_iv!%2Cv_rv!%2Cv_iv!%2Cvk_rv!%2Cvk_iv!%2Cssm_rv!%2Cssm_iv!%2Csem_rv!%2Csem_iv!%2Ce_rv!%2Ce_iv!%2Cgs_rv!%2Cgs_iv!%2Cstellplatzsatzung!%2Cberatung_61_63~%2Csgk_rot~%2Cg_gemarkung!%2Cg_stadtbezirk!%2Cg_stadtteil!%2Cg_ortsbezirk!%2Cg_stadtgrenze&bl=bplan_raster_auf_stadtkarte&t=bau_planungsrecht&c=476674%2C5551405&s=13900",
+   "homepage": "http://www.frankfurt.de/",
+   "geoportal": null
+  },
+  "Freiensteinau": {
+   "in_progress": "https://www.freiensteinau.de/bauen-gewerbe-wirtschaft/bebauungsplaene.html",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "https://www.freiensteinau.de/",
+   "geoportal": null
+  },
+  "Freigericht": {
+   "in_progress": "https://www.freigericht.de/leben-wohnen/bauen-wohnen/stadtplanung/buergerbeteiligung/",
+   "in_force": "https://www.freigericht.de/leben-wohnen/bauen-wohnen/stadtplanung/bebauungsplaene/",
+   "homepage": "https://www.freigericht.de/",
+   "geoportal": null
+  },
+  "Friedberg": {
+   "in_progress": "https://www.friedberg-hessen.de/de/mein-friedberg/wohnen/bauleitplanung/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.friedberg-hessen.de/de/mein-friedberg/wohnen/bauleitplanung/bebauungsplaene-im-bestand/",
+   "homepage": "http://www.friedberg-hessen.de/",
+   "geoportal": null
+  },
+  "Friedewald": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.gemeinde-friedewald.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52145&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=523765,5581553,533989,5593159"
+  },
+  "Friedrichsdorf": {
+   "in_progress": "https://www.friedrichsdorf.de/leben/bauen-wohnen/bebauungsplaene/bebauungsplaene-in-der-offenlage",
+   "in_force": "https://www.friedrichsdorf.de/leben/bauen-wohnen/bebauungsplaene/rechtskraeftige-bebauungsplaene",
+   "homepage": "https://www.friedrichsdorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=469223,5564401,477893,5571016"
+  },
+  "Frielendorf": {
+   "in_progress": "https://www.frielendorf.de/rathaus-politik/aktuelles/beteiligungsverfahren/",
+   "in_force": null,
+   "homepage": "https://www.frielendorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42564&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=517485,5638323,529400,5651607"
+  },
+  "Fritzlar": {
+   "in_progress": "https://www.fritzlar.de/rathaus-politik/service/bauleitplanung/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-fritzlar.html",
+   "homepage": "https://www.fritzlar.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=51006&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=513054,5659152,525825,5672149"
+  },
+  "Fronhausen": {
+   "in_progress": "https://barrierefrei.fronhausen.de/knowledge-base/amtliche-bekanntmachungen/",
+   "in_force": "https://barrierefrei.fronhausen.de/knowledge-base/bebauungs-und-flaechennutzungsplaene/",
+   "homepage": "https://barrierefrei.fronhausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52346&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=474914,5614203,483586,5619243"
+  },
+  "Fränkisch-Crumbach": {
+   "in_progress": "http://www.fraenkisch-crumbach.de/bauleitplanung",
+   "in_force": "http://www.fraenkisch-crumbach.de/bauleitplanung",
+   "homepage": "http://www.fraenkisch-crumbach.de/",
+   "geoportal": null
+  },
+  "Fulda": {
+   "in_progress": "http://www.bauen-fulda-stadt.de/",
+   "in_force": "https://www.fulda.de/kultur-freizeit/bauen-wirtschaft/stadtentwicklung-stadtplanung/bebauungsplaene-und-aktuelle-bauleitplanung",
+   "homepage": "http://www.fulda.de/",
+   "geoportal": null
+  },
+  "Fuldabrück": {
+   "in_progress": "https://www.fuldabrueck.de/aktuelles",
+   "in_force": "https://www.fuldabrueck.de/gemeinde/bauen/bebauungsplaene",
+   "homepage": "http://www.fuldabrueck.de/",
+   "geoportal": null
+  },
+  "Fuldatal": {
+   "in_progress": "https://www.fuldatal.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.fuldatal.de/rathaus-politik/verwaltung/bauen/bebauungsplaene/",
+   "homepage": "https://www.fuldatal.de/",
+   "geoportal": null
+  },
+  "Fürth (Odenwald)": {
+   "in_progress": "https://www.gemeinde-fuerth.de/bauen-umwelt-und-wirtschaft/bauen/bauleitplanung/",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&client=flex",
+   "homepage": "https://www.gemeinde-fuerth.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=479870,5496708,491858,5504042"
+  },
+  "Gedern": {
+   "in_progress": "https://www.gedern.de/seite/332395/bauleitplanung.html",
+   "in_force": "https://www.gedern.de/seite/332395/bauleitplanung.html",
+   "homepage": "https://www.gedern.de/",
+   "geoportal": null
+  },
+  "Geisenheim": {
+   "in_progress": "https://www.geisenheim.de/bauleitplanverfahren",
+   "in_force": "https://www.geisenheim.de/bebauungsplaene",
+   "homepage": "https://www.geisenheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=420059,5536381,427780,5550033"
+  },
+  "Gelnhausen": {
+   "in_progress": "https://www.gelnhausen.de/rathaus-politik/verwaltung/bauamt/bebauungsplaene/",
+   "in_force": "https://www.gelnhausen.de/rathaus-politik/verwaltung/bauamt/bebauungsplaene/",
+   "homepage": "https://www.gelnhausen.de/",
+   "geoportal": null
+  },
+  "Gemünden (Felda)": {
+   "in_progress": "https://gemuenden-felda.de/Bauen-Versorgung/Bauleitplanung/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.gemuenden-felda.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58939&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=500604,5609564,510645,5619902"
+  },
+  "Gemünden (Wohra)": {
+   "in_progress": "http://www.gemuenden-wohra.de/seite/520977/bebauungspl%C3%A4ne-im-verfahren.html",
+   "in_force": "http://www.gemuenden-wohra.de/seite/420664/bebauungspl%C3%A4ne.html",
+   "homepage": "http://www.gemuenden-wohra.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48201&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490862,5642652,502559,5651928"
+  },
+  "Gernsheim": {
+   "in_progress": "http://www.gernsheim.de/bauen-wohnen/laufende-bauleitplanverfahren/",
+   "in_force": "https://www.gernsheim.de/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.gernsheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55105&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=460248,5507233,468460,5515398"
+  },
+  "Gersfeld": {
+   "in_progress": "https://www.gersfeld.de/bauen-wohnen.html",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=68966&center=564704,5589696&mapFavorite=Bauleitplanung",
+   "homepage": "http://www.gersfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=62298&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=556849,5583186,570777,5594973"
+  },
+  "Gießen": {
+   "in_progress": "https://www.giessen.de/Leben/Wohnen-Planen-Bauen/Bebauungspläne/Aktuelle-Bauleitplanverfahren/",
+   "in_force": "https://www.giessen.de/Leben/Wohnen-Planen-Bauen/Bebauungspläne/Rechtskräftige-Bebauungspläne/",
+   "homepage": "https://www.giessen.de/",
+   "geoportal": null
+  },
+  "Gilserberg": {
+   "in_progress": "https://www.gilserberg.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": null,
+   "homepage": "https://www.gilserberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42685&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=498094,5639012,511010,5649747"
+  },
+  "Ginsheim-Gustavsburg": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.gigu.de",
+   "geoportal": null
+  },
+  "Gladenbach": {
+   "in_progress": "https://www.gladenbach.de/bauen-wohnen/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534010?s=d5c681bd766734ef5ed5f09c92f844c419ba14aa",
+   "homepage": "https://www.gladenbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52353&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465132,5619889,475479,5630711"
+  },
+  "Glashütten": {
+   "in_progress": "https://www.gemeinde-glashuetten.de/rathaus-politik/buergerservice/bauen-wohnen/",
+   "in_force": null,
+   "homepage": "http://www.gemeinde-glashuetten.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=453770,5558480,460953,5567580"
+  },
+  "Glauburg": {
+   "in_progress": null,
+   "in_force": "https://gis.wetterau.de/GISWetterau/synserver?project=GISBPlan&client=core&language=de",
+   "homepage": "https://www.glauburg.de/",
+   "geoportal": null
+  },
+  "Gorxheimertal": {
+   "in_progress": "http://www.gorxheimertal.de/index_main.php?unid=3128&PHPSESSID=dd1d66bd7005410c5729fdac3d3f0a34",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&client=flex",
+   "homepage": "http://www.gorxheimertal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=478480,5484711,483679,5488402"
+  },
+  "Grasellenbach": {
+   "in_progress": null,
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&client=flex",
+   "homepage": "http://www.grasellenbach.de/",
+   "geoportal": null
+  },
+  "Grebenau": {
+   "in_progress": "http://www.grebenau.de/Bauleitplanung.html",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.grebenau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56832&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=524930,5615556,535807,5624304"
+  },
+  "Grebenhain": {
+   "in_progress": "https://www.grebenhain.de/bauen-umwelt-energie-de/bauen/bauleitplanung/bebauungsplaene-1.html",
+   "in_force": "https://www.grebenhain.de/bauen-umwelt-energie-de/bauen/bauleitplanung/bebauungsplaene.html",
+   "homepage": "https://www.grebenhain.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=50613&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=517449,5587259,532277,5598909"
+  },
+  "Grebenstein": {
+   "in_progress": "https://www.grebenstein.de/bekanntmachungen/index.php",
+   "in_force": "https://www.landkreiskassel.de/geoportal-region-kassel/index.php",
+   "homepage": "https://www.grebenstein.de/",
+   "geoportal": null
+  },
+  "Greifenstein": {
+   "in_progress": "https://www.greifenstein.de/gewerbe-grundstuecksmarkt/aktuelle-bauleitplanung.html",
+   "in_force": "https://www.greifenstein.de/gewerbe-grundstuecksmarkt/b-plaene.html",
+   "homepage": "https://www.greifenstein.de/",
+   "geoportal": null
+  },
+  "Griesheim": {
+   "in_progress": "https://www.griesheim.de/wohnen-umwelt/bauleitplanung",
+   "in_force": "https://www.ladadi.de/bauen-umwelt/bauaufsicht/grundstuecksinformationen.html",
+   "homepage": "https://www.griesheim.de/",
+   "geoportal": null
+  },
+  "Groß-Bieberau": {
+   "in_progress": "https://www.gross-bieberau.de/seite/de/stadtverwaltung/035:3102:1157/tn_3102/Amtliche_Bekanntmachung.html",
+   "in_force": null,
+   "homepage": "https://www.gross-bieberau.de/",
+   "geoportal": null
+  },
+  "Groß-Gerau": {
+   "in_progress": "https://www.gross-gerau.de/Stadt-Verwaltung/Stadtverwaltung/Amtliche-Bekanntmachungen/",
+   "in_force": "https://www.gross-gerau.de/Stadt-Bürger/Wohnen-Bauen/Bebauungspläne-online/",
+   "homepage": "https://www.gross-gerau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55105&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=457224,5523546,467774,5534933"
+  },
+  "Groß-Rohrheim": {
+   "in_progress": "https://www.gross-rohrheim.de/wirtschaft-bauen/serviceportal-wirtschaft-bauen/amtliche-bekanntmachungen",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&stateID=ccea6975-ab2d-485e-9c68-ef6e49fd1d08&client=flex",
+   "homepage": "http://www.gross-rohrheim.de/",
+   "geoportal": null
+  },
+  "Groß-Umstadt": {
+   "in_progress": "http://www.gross-umstadt.de/",
+   "in_force": null,
+   "homepage": "http://www.gross-umstadt.de/",
+   "geoportal": null
+  },
+  "Groß-Zimmern": {
+   "in_progress": "https://www.gross-zimmern.de/rathaus-politik/aktuelles/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.gross-zimmern.de/recht-wirtschaft-bauen/planen-bauen-wohnen/buergergis/",
+   "homepage": "http://www.gross-zimmern.de/",
+   "geoportal": null
+  },
+  "Großalmerode": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.grossalmerode.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=43504&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=551095,5673806,560041,5682420"
+  },
+  "Großenlüder": {
+   "in_progress": "https://www.grossenlueder.de/bauen-gewerbe/bauen/bauleitplanung-im-verfahren-keine-offenlegung/",
+   "in_force": "https://www.grossenlueder.de/bauen-gewerbe/bauen/flaechennutzungsplan-und-bebauungsplaene/",
+   "homepage": "http://www.grossenlueder.de/",
+   "geoportal": null
+  },
+  "Großkrotzenburg": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.grosskrotzenburg.de/",
+   "geoportal": null
+  },
+  "Grävenwiesbach": {
+   "in_progress": "https://www.graevenwiesbach.de/rathaus-politik/veroeffentlichungen/bekanntmachungen?",
+   "in_force": "https://www.graevenwiesbach.de/leben-freizeit/bauen-wohnen/bauen/bebauungsplaene#c14708",
+   "homepage": "https://www.graevenwiesbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=456481,5577190,465838,5584931"
+  },
+  "Grünberg": {
+   "in_progress": "https://www.gruenberg.de/leben-wohnen/bauen-wohnen/bauleitplanung/",
+   "in_force": "https://www.gruenberg.de/leben-wohnen/bauen-wohnen/bauleitplanung/",
+   "homepage": "https://www.gruenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=59077&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=489371,5600394,504921,5615382"
+  },
+  "Gründau": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.gruendau.info/seite/de/gemeinde/02/-/Startseite.html",
+   "geoportal": null
+  },
+  "Gudensberg": {
+   "in_progress": "http://www.gudensberg.de/bauleitplanung",
+   "in_force": "http://www.geoportal.hessen.de/portal/karten.html?WMC=1335",
+   "homepage": "http://www.gudensberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39441&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=521140,5665285,530088,5678228"
+  },
+  "Guxhagen": {
+   "in_progress": "https://guxhagen.de/category/amtliche-bekanntmachungen/",
+   "in_force": "https://guxhagen.de/rathaus-buergerservice/rathaus/infos-fuer-buerger/bauen/bebauungsplaene/",
+   "homepage": "http://www.guxhagen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39555&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=531476,5669214,539975,5674945"
+  },
+  "Habichtswald": {
+   "in_progress": null,
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=519239.5255%2C5684928",
+   "homepage": "http://www.habichtswald.de/",
+   "geoportal": null
+  },
+  "Hadamar": {
+   "in_progress": "https://www.hadamar.de/bauen/bebauungsplaene",
+   "in_force": "https://www.hadamar.de/bauen/bebauungsplaene",
+   "homepage": "https://www.hadamar.de/",
+   "geoportal": null
+  },
+  "Haiger": {
+   "in_progress": "https://www.haiger.de/rathaus-politik/bauen-stadtentwicklung/bebauungsplaene/",
+   "in_force": "https://www.haiger.de/rathaus-politik/bauen-stadtentwicklung/bebauungsplaene/",
+   "homepage": "https://www.haiger.de/",
+   "geoportal": null
+  },
+  "Haina (Kloster)": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.haina.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48228&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490788,5648668,506802,5659288"
+  },
+  "Hainburg": {
+   "in_progress": "https://www.hainburg.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.hainburg.de/rathaus-politik/verwaltung/fb-2-planen-bauen-und-umwelt/",
+   "homepage": "https://www.hainburg.de/",
+   "geoportal": null
+  },
+  "Hammersbach": {
+   "in_progress": null,
+   "in_force": "https://hammersbach.eu/bauen-wirtschaft/bebauungsplaene.html",
+   "homepage": "https://hammersbach.eu/",
+   "geoportal": null
+  },
+  "Hanau": {
+   "in_progress": "https://www.hanau.de/stadtentwicklung/bauleitplaene-im-beteiligungsverfahren/index.html",
+   "in_force": "https://www.hanau.de/stadtentwicklung/b-plaene/index.html",
+   "homepage": "https://www.hanau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56862&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490146,5547010,502162,5560375"
+  },
+  "Hasselroth": {
+   "in_progress": "https://www.hasselroth.de/buergerportal/aktuelles/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.hasselroth.de/buergerportal/ortsrecht/bebauungsplaene/",
+   "homepage": "https://www.hasselroth.de/",
+   "geoportal": null
+  },
+  "Hattersheim am Main": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.hattersheim.de/",
+   "geoportal": null
+  },
+  "Hatzfeld (Eder)": {
+   "in_progress": "https://www.hatzfeldeder.de/seite/de/stadt/02/WB/Herzlich_willkommen_in_Hatzfeld_Eder.html",
+   "in_force": null,
+   "homepage": "https://www.hatzfeldeder.de/seite/de/stadt/02/WB/Herzlich_willkommen_in_Hatzfeld_Eder.html",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48245&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=463020,5644173,473595,5652752"
+  },
+  "Hauneck": {
+   "in_progress": "https://www.hauneck.de/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-hauneck.html",
+   "homepage": "https://www.hauneck.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39603&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=548810,5627117,554512,5633703"
+  },
+  "Haunetal": {
+   "in_progress": "https://www.haunetal.de/seite/776558/aktuelle-bauleitverfahren.html",
+   "in_force": "https://www.haunetal.de/seite/531695/bebauungspl%C3%A4ne.html",
+   "homepage": "https://www.haunetal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39659&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=542630,5618613,552135,5629125"
+  },
+  "Heidenrod": {
+   "in_progress": "https://www.heidenrod.de/laufende-verfahren/",
+   "in_force": "https://www.heidenrod.de/bebauungsplaene/",
+   "homepage": "https://www.heidenrod.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=420226,5550731,431654,5565666"
+  },
+  "Helsa": {
+   "in_progress": "https://www.gemeinde-helsa.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/bauleitplanung/",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=537701.5444%2C5672463",
+   "homepage": "http://www.gemeinde-helsa.de/",
+   "geoportal": null
+  },
+  "Heppenheim": {
+   "in_progress": "https://www.heppenheim.de/wirtschaft-stadtentwicklung/stadtplanung-bauen/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.heppenheim.de/wirtschaft-stadtentwicklung/stadtplanung-bauen/rechtskraeftige-bebauungsplaene/",
+   "homepage": "http://www.heppenheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=470321,5494551,480590,5503233"
+  },
+  "Herborn": {
+   "in_progress": "https://www.herborn.de/rathaus-politik/oeffentliche-bekanntmachungen/bauleitplanung/",
+   "in_force": "https://experience.arcgis.com/experience/c535f286fd674cc087d80379fbcdf6b4/",
+   "homepage": "http://www.herborn.de/",
+   "geoportal": null
+  },
+  "Herbstein": {
+   "in_progress": "https://www.herbstein.de/index_main.php?unid=2507&websiteid=default&PHPSESSID=25125a7b795e0e3f48690a67b1465e60",
+   "in_force": "https://www.herbstein.de/index_main.php?unid=2507&websiteid=default&PHPSESSID=25125a7b795e0e3f48690a67b1465e60",
+   "homepage": "http://www.herbstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=59047&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=517167,5595680,535252,5604771"
+  },
+  "Heringen (Werra)": {
+   "in_progress": "https://www.heringen.de/stadtverwaltung/bauleitplanung/bauleitplanverfahren/bauleitplanungen_bebauungsplaene.html",
+   "in_force": "https://www.heringen.de/stadtverwaltung/bauleitplanung/bebauungsplaene/bebauungsplaene_der_stadt_heringen_werra.html",
+   "homepage": "https://www.heringen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39685&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=562739,5633634,574560,5643126"
+  },
+  "Herleshausen": {
+   "in_progress": "https://www.herleshausen.de/seite/346738/bebauungspläne.html",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-herleshausen.html",
+   "homepage": "https://www.herleshausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39745&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=572277,5649700,585179,5657659"
+  },
+  "Hessisch Lichtenau": {
+   "in_progress": "https://www.hessisch-lichtenau.de/wirtschaft-wohnen/bauen-in-hessisch-lichtenau/bebauungsplaene",
+   "in_force": "https://www.hessisch-lichtenau.de/wirtschaft-wohnen/bauen-in-hessisch-lichtenau/bebauungsplaene",
+   "homepage": "http://www.hessisch-lichtenau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39795&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=543582,5666046,559853,5677292"
+  },
+  "Heuchelheim": {
+   "in_progress": "https://www.heuchelheim.de/bauen-verkehr/wohnen-und-bauen/aktuelle-bauleitplanverfahren/",
+   "in_force": "https://www.heuchelheim.de/bauen-verkehr/wohnen-und-bauen/bebauungsplaene/",
+   "homepage": "http://www.heuchelheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57779&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=470642,5601475,474745,5606538"
+  },
+  "Heusenstamm": {
+   "in_progress": "https://www.heusenstamm.de/de/buerger-und-stadt/pressecenter/offenlagen",
+   "in_force": "https://buergergis.kreis-offenbach.de/apps/bplan/bplan_online.htm",
+   "homepage": "http://www.heusenstamm.de/",
+   "geoportal": null
+  },
+  "Hilders": {
+   "in_progress": "https://www.hilders.de/amtliche-bekanntmachungen",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=52743&center=566888,5601106&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.hilders.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=64082&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=563325,5596508,575206,5606620"
+  },
+  "Hirschhorn": {
+   "in_progress": "https://www.hirschhorn.de/rathaus-buergerservice/abteilungen/bauen-und-planen/",
+   "in_force": "https://www.hirschhorn.de/rathaus-buergerservice/abteilungen/bauen-und-planen/",
+   "homepage": "https://www.hirschhorn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=487240,5473777,496497,5481439"
+  },
+  "Hirzenhain": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "http://www.hirzenhain.de/",
+   "geoportal": null
+  },
+  "Hochheim am Main": {
+   "in_progress": "https://hochheim.de/leben-in-hochheim/bauen/bauleitverfahren",
+   "in_force": "https://hochheim.de/leben-in-hochheim/bauen/bauleitverfahren",
+   "homepage": "http://www.hochheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=59914&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=451998,5538478,457954,5545274"
+  },
+  "Hofbieber": {
+   "in_progress": "http://www.hofbieber.de/bauen-wohnen/private-bauangelegenheiten/bauleitplanung",
+   "in_force": "https://www.isp-gmbh.eu/geoportal/mapper.html?gui=lkr_fulda&site=hofbieber",
+   "homepage": "https://www.hofbieber.de/",
+   "geoportal": null
+  },
+  "Hofgeismar": {
+   "in_progress": "https://www.hofgeismar.de/wirtschaft/bauleitplanung/",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=518077.2737%2C5701761",
+   "homepage": "https://www.hofgeismar.de/",
+   "geoportal": null
+  },
+  "Hofheim am Taunus": {
+   "in_progress": "https://www.hofheim.de/bauleitplanverfahren",
+   "in_force": "https://www.hofheim.de/leben-in-hofheim/planen-bauen-und-verkehr/planen-und-bauen/bauberatung/bebauungsplaene-der-stadt-hofheim-am-taunus/",
+   "homepage": "http://www.hofheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55123&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=453056,5543870,462408,5554648"
+  },
+  "Hohenahr": {
+   "in_progress": "https://www.hohenahr.de/rathaus-politik/aktuelles/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.hohenahr.de/bauen-umwelt/bauen/bebauungsplaene-aus-unseren-ortsteilen/",
+   "homepage": "https://www.hohenahr.de/",
+   "geoportal": null
+  },
+  "Hohenroda": {
+   "in_progress": "https://www.hohenroda.de/rathaus-gemeinde-verwaltung/bekanntmachungen",
+   "in_force": "https://www.hohenroda.de/bauen-wohnen-leben/bebauungsplaene",
+   "homepage": "https://www.hohenroda.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=39892&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=562496,5624361,568866,5634704"
+  },
+  "Hohenstein": {
+   "in_progress": "http://www.hohenstein-hessen.de/information/bauleitplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "http://www.hohenstein-hessen.de/information/bauleitplaene/bebauungsplaene-rechtskraeftig/",
+   "homepage": "https://hohenstein-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=429792,5554324,440725,5566293"
+  },
+  "Homberg (Efze)": {
+   "in_progress": "https://www.homberg-efze.de/wirtschaft-stadtentwicklung/stadtentwicklung/bauleitplanung/",
+   "in_force": "https://www.geoportalnordhessen.de/de/bplaene-schwalm-eder.html",
+   "homepage": "https://www.homberg-efze.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=51005&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=522940,5642001,534084,5658843"
+  },
+  "Homberg (Ohm)": {
+   "in_progress": "https://www.homberg.de/de/rathaus/aktuelles/bekanntmachung-bauleitplaene",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.homberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=50746&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=493362,5613666,507352,5624385"
+  },
+  "Hosenfeld": {
+   "in_progress": "https://www.gemeinde-hosenfeld.de/aktuelles-infos/amtliche-bekanntmachungen/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=49476&center=535288,5595722&mapFavorite=Bauleitplanung",
+   "homepage": "http://www.gemeinde-hosenfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=61883&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=530314,5591468,540807,5600654"
+  },
+  "Hungen": {
+   "in_progress": "https://www.hungen.de/umwelt-stadtentwicklung/infrastruktur/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.hungen.de/umwelt-stadtentwicklung/infrastruktur/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.hungen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55574&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=485457,5586023,500153,5597363"
+  },
+  "Höchst im Odenwald": {
+   "in_progress": "https://www.hoechst-i-odw.de/rathaus-politik/rathaus/bebauungsplaene/",
+   "in_force": "https://www.hoechst-i-odw.de/rathaus-politik/rathaus/bebauungsplaene/",
+   "homepage": "http://www.hoechst-i-odw.de/",
+   "geoportal": null
+  },
+  "Hünfeld": {
+   "in_progress": "https://www.huenfeld.de/de/digitaler-service/teilhabe/bauleitplanung/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=82797&center=553309,5613826&mapFavorite=Bauleitplanung",
+   "homepage": "http://www.huenfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=63186&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=543843,5605262,560279,5621497"
+  },
+  "Hünfelden": {
+   "in_progress": "https://www.huenfelden.de/bauen-wohnen/bauleitplanung/",
+   "in_force": "https://www.huenfelden.de/bauen-wohnen/bauleitplanung/",
+   "homepage": "https://www.huenfelden.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=433832,5569591,445533,5579081"
+  },
+  "Hünstetten": {
+   "in_progress": "https://www.huenstetten.de/buergerservice/bauleitplanung-bebauungsplaene/aktuelle-bauleitverfahren/",
+   "in_force": "https://www.huenstetten.de/buergerservice/bauleitplanung-bebauungsplaene/bebauungsplaene/",
+   "homepage": "http://www.gemeinde-huenstetten.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=438430,5560019,446611,5571392"
+  },
+  "Hüttenberg": {
+   "in_progress": "https://www.huettenberg.de/zukunfts-raum/bauen/bauleitplanung/",
+   "in_force": "https://www.huettenberg.de/zukunfts-raum/bauen/bauleitplanung/",
+   "homepage": "http://www.huettenberg.de/",
+   "geoportal": null
+  },
+  "Idstein": {
+   "in_progress": "https://www.idstein.de/umwelt-bauen/stadtentwicklung-stadtplanung/bebauungsplaene/im-verfahren/",
+   "in_force": "https://www.idstein.de/umwelt-bauen/stadtentwicklung-stadtplanung/bebauungsplaene/im-bestand/",
+   "homepage": "http://www.idstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=443033,5558064,457623,5569861"
+  },
+  "Immenhausen": {
+   "in_progress": "https://www.immenhausen.de/news/index.php?rubrik=1",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=524572.0336%2C5693694",
+   "homepage": "https://www.immenhausen.de/",
+   "geoportal": null
+  },
+  "Jesberg": {
+   "in_progress": "https://www.gemeinde-jesberg.de/rathaus-politik/verwaltung/bauleitplanung",
+   "in_force": null,
+   "homepage": "https://www.gemeinde-jesberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42718&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=503858,5644372,513312,5653118"
+  },
+  "Jossgrund": {
+   "in_progress": "https://www.jossgrund.de/buergerservice-rathaus/veroeffentlichungen/bekanntmachungen/",
+   "in_force": null,
+   "homepage": "https://www.jossgrund.de/",
+   "geoportal": null
+  },
+  "Kalbach": {
+   "in_progress": "https://www.gemeinde-kalbach.de/gemeinde-und-rathaus/amtliche-bekanntmachungen",
+   "in_force": "https://isp-gmbh.eu/geoportal/mapper.html?gui=lkr_fulda&site=kalbach",
+   "homepage": "https://www.gemeinde-kalbach.de/",
+   "geoportal": null
+  },
+  "Karben": {
+   "in_progress": "https://www.karben.de/bauen-wirtschaft/bauleitplanung-bauen-wohnen/bebauungsplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.karben.de/bauen-wirtschaft/bauleitplanung-bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.karben.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=477782,5560275,487688,5568447"
+  },
+  "Kassel": {
+   "in_progress": "https://www.kassel.de/aktuelles/bebauungsplanverfahren/bebauungsplanverfahren.php",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77",
+   "homepage": "https://kassel.de/index.php",
+   "geoportal": null
+  },
+  "Kaufungen": {
+   "in_progress": "https://www.kaufungen.eu/Aktuelles/Aktuelle-Bauleitplanung/",
+   "in_force": null,
+   "homepage": "http://www.kaufungen.eu/",
+   "geoportal": null
+  },
+  "Kefenrod": {
+   "in_progress": "https://www.gemeinde-kefenrod.de/seite/387822/offenlage-b-plan.html",
+   "in_force": "https://www.gemeinde-kefenrod.de/seite/387818/bauleitplanung.html",
+   "homepage": "https://www.gemeinde-kefenrod.de/",
+   "geoportal": null
+  },
+  "Kelkheim (Taunus)": {
+   "in_progress": "https://kelkheim.de/_rubric/index.php?rubric=DE+Buergerservice+Verwaltung+Bauen-Bebauung",
+   "in_force": "https://mapview.region-frankfurt.de/maps/resources/apps/BPlan/index.html?lang=de&graphics=%5Bobject+Object%5D&vm=2D&l=-BP7%2C-BP6%2C-BP5%2C-BP4%2C-BP3&s=31214.771138550925&r=0&c=461062.1125526928%2C5555020.49596487",
+   "homepage": "http://www.kelkheim.de/",
+   "geoportal": null
+  },
+  "Kelsterbach": {
+   "in_progress": "https://kelsterbach.de/?NavID=3950.30.1",
+   "in_force": "https://kelsterbach.de/?NavID=3950.61.1",
+   "homepage": "https://www.kelsterbach.de/",
+   "geoportal": null
+  },
+  "Kiedrich": {
+   "in_progress": "https://www.kiedrich.de/wohnen-leben/wohnen-und-bauen/bebauungsplaene/",
+   "in_force": "https://www.kiedrich.de/wohnen-leben/wohnen-und-bauen/bebauungsplaene/",
+   "homepage": "https://www.kiedrich.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=431584,5542100,436200,5548798"
+  },
+  "Kirchhain": {
+   "in_progress": "https://www.kirchhain.de/Verwaltung-Politik/Verwaltung/Bekanntmachungen/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534011",
+   "homepage": "http://www.kirchhain.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52370&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=487905,5625793,500319,5638112"
+  },
+  "Kirchheim": {
+   "in_progress": "https://www.kirchheim.de/seite/347468/bebauungs-flächennutzungspl.-im-verfahren.html",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-kirchheim.html",
+   "homepage": "http://www.kirchheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40078&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=534810,5628523,544348,5637767"
+  },
+  "Kirtorf": {
+   "in_progress": "https://www.stadt-kirtorf.de/bekanntmachung-bauleitplanung",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "https://www.stadt-kirtorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58980&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=501065,5617945,513306,5631206"
+  },
+  "Knüllwald": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "http://www.knuellwald.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40127&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=530937,5639842,540992,5658380"
+  },
+  "Korbach": {
+   "in_progress": "http://www.korbach.de/bekanntmachungen",
+   "in_force": "https://www.korbach.de/bauleitplanung",
+   "homepage": "https://www.korbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48290&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=480978,5673068,497674,5686970"
+  },
+  "Kriftel": {
+   "in_progress": "https://www.kriftel.de/rathaus-politik/aktuelles/beteiligungsverfahren/",
+   "in_force": "https://mapview.region-frankfurt.de/maps/resources/apps/RegioMap/index.html?lang=de&graphics=%5Bobject+Object%5D&vm=2D&l=%7Ehk%28%7E0%7Bt%3A80%7D%29%2C%7Ek2%28%7E4%7Bt%3A8%7D%2C%7E5%7Bt%3A8%7D%2C%7E6%7Bt%3A12%7D%29%2Cbp&s=28172.065573770393&r=0&c=463309.43018371303%2C5548262.43869987",
+   "homepage": "https://www.kriftel.de/",
+   "geoportal": null
+  },
+  "Kronberg in Taunus": {
+   "in_progress": "https://www.kronberg.de/de/planen-bauen/bebauungsplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.kronberg.de/de/planen-bauen/bebauungsplaene/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.kronberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=462508,5556886,468891,5563016"
+  },
+  "Königstein im Taunus": {
+   "in_progress": "https://www.koenigstein.de/rathaus-politik/bauen-wohnen/bebauungsplaene-in-aufstellung/",
+   "in_force": "https://www.koenigstein.de/rathaus-politik/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.koenigstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=458023,5556412,465270,5564385"
+  },
+  "Körle": {
+   "in_progress": "https://koerle.de/bauleitplanung/",
+   "in_force": "https://koerle.de/bauleitplanung/",
+   "homepage": "https://koerle.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40179&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=533758,5667354,541784,5671575"
+  },
+  "Künzell": {
+   "in_progress": "https://www.kuenzell.de/service/bauen-und-wohnen/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=47343&center=553925,5597789&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.kuenzell.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=63659&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=549482,5593838,559395,5600730"
+  },
+  "Lahnau": {
+   "in_progress": "https://www.lahnau.de/Aktuelles-Termine/Bekanntmachungen/",
+   "in_force": "https://www.lahnau.de/Aus-dem-Rathaus/Bebauungspl%C3%A4ne/",
+   "homepage": "https://www.lahnau.de/",
+   "geoportal": null
+  },
+  "Lahntal": {
+   "in_progress": "https://www.lahntal.de/aktuelles/bekanntmachung/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene/@478695.08,5633182.08,50000",
+   "homepage": "http://lahntal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52385&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=472854,5631166,485458,5637672"
+  },
+  "Lampertheim": {
+   "in_progress": "https://www.lampertheim.de/bauen-energie-umwelt/planen-und-bauen/stadtentwicklung/aktuelle-projekte/",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis",
+   "homepage": "http://www.lampertheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=454234,5491264,470667,5503062"
+  },
+  "Langen": {
+   "in_progress": "https://www.langen.de/de/bebauungsplanung.html",
+   "in_force": "https://www.langen.de/de/bebauungsplaene.html",
+   "homepage": "http://www.langen.de/",
+   "geoportal": null
+  },
+  "Langenselbold": {
+   "in_progress": "https://www.langenselbold.de/rathaus-politik-buergerservice/bauen-planung/bebauungsplaene-im-verfahren.html",
+   "in_force": "https://www.langenselbold.de/rathaus-politik-buergerservice/bauen-planung/bebauungsplaene-rechtskraeftig.html",
+   "homepage": "https://www.langenselbold.de/",
+   "geoportal": null
+  },
+  "Langgöns": {
+   "in_progress": "https://www.langgoens.de/umwelt-planen-bauen-infrastruktur/planen-bauen/bauleitplanung/",
+   "in_force": "https://www.langgoens-web.de/umwelt-planen-bauen-infrastruktur/planen-bauen/bauleitplanung/",
+   "homepage": "http://www.langgoens.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57176&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=466602,5584955,478936,5596125"
+  },
+  "Laubach": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "http://www.laubach-online.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56216&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=493402,5592946,509522,5603296"
+  },
+  "Lauterbach": {
+   "in_progress": "https://www.lauterbach-hessen.de/rathaus/bauen-wohnen-umwelt/bauleitplanung/aktuelle-bauleitplanverfahren.html",
+   "in_force": "https://www.lauterbach-hessen.de/rathaus/bauen-wohnen-umwelt/bauleitplanung.html",
+   "homepage": "https://www.lauterbach-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58987&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=520119,5602889,532073,5617014"
+  },
+  "Lautertal (Odenwald)": {
+   "in_progress": "https://www.lautertal.de/na-h-tuerlich-informiert/buergerservice/bauleitplanung/",
+   "in_force": "https://www.lautertal.de/na-h-tuerlich-informiert/buergerservice/bauleitplanung/",
+   "homepage": "https://www.lautertal.de/",
+   "geoportal": null
+  },
+  "Lautertal (Vogelsberg)": {
+   "in_progress": "https://www.lautertal-vogelsberg.de/rathaus-politik/a-bis-z/b/bauleitplanung.html",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/viewer-bplan-lautertal.html",
+   "homepage": "http://www.lautertal-vogelsberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58338&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=516244,5598113,525130,5610360"
+  },
+  "Leun": {
+   "in_progress": "https://www.leun.de/bauen-wohnen/bebauungsplaene/in-aufstellung-befindliche-bebauungsplaene/",
+   "in_force": "https://www.leun.de/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.leun.de/",
+   "geoportal": null
+  },
+  "Lich": {
+   "in_progress": "https://www.lich.de/stadtentwicklung/flaechennutzungsplan-bebauungsplaene/aktuelle-bauleitplanverfahren",
+   "in_force": "https://www.lich.de/stadtentwicklung/flaechennutzungsplan-bebauungsplaene/rechtskraeftige-bebauungsplaene",
+   "homepage": "http://www.lich.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57324&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=481420,5589432,494832,5600703"
+  },
+  "Lichtenfels": {
+   "in_progress": "https://www.stadt-lichtenfels.de/index.php?mid=21",
+   "in_force": "https://www.stadt-lichtenfels.de/index.php?mid=26#",
+   "homepage": "https://www.stadt-lichtenfels.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48413&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=478443,5661558,491487,5675918"
+  },
+  "Liebenau": {
+   "in_progress": null,
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=509967.6671%2C5700033",
+   "homepage": "https://www.stadt-liebenau.de/",
+   "geoportal": null
+  },
+  "Liederbach am Taunus": {
+   "in_progress": "https://www.liederbach.eu/seite/de/gemeinde/0522/-/Bauen_und_Wohnen.html",
+   "in_force": "https://www.liederbach.eu/datei/de/gemeinde/-/2425/extLink",
+   "homepage": "http://www.liederbach.eu/",
+   "geoportal": null
+  },
+  "Limburg an der Lahn": {
+   "in_progress": "https://www.limburg.de/Beteiligung-der-Oeffentlichkeit",
+   "in_force": "https://www.limburg.de/Bebauungsplaene",
+   "homepage": "http://www.limburg.de/",
+   "geoportal": null
+  },
+  "Limeshain": {
+   "in_progress": "https://www.limeshain.de/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.limeshain.de/rathaus/bauverwaltung/",
+   "homepage": "http://www.limeshain.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=496965,5565722,501682,5570345"
+  },
+  "Linden": {
+   "in_progress": "https://www.linden.de/stadt/planen-bauen/bauleitplanung",
+   "in_force": "https://www.linden.de/stadt/planen-bauen/b%C3%BCrger-gis",
+   "homepage": "http://www.linden.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56330&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=472798,5594535,479536,5601438"
+  },
+  "Lindenfels": {
+   "in_progress": "https://www.lindenfels.de/buergerservice/bekanntmachungen-offenlegungen-haushaltsplaene/bebauungsplaene/",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&client=flex&expressinstall=true",
+   "homepage": "http://www.lindenfels.de/",
+   "geoportal": null
+  },
+  "Linsengericht": {
+   "in_progress": "https://www.linsengericht.de/rathaus-politik/aktuelles/bauleitplaene-im-verfahren/",
+   "in_force": "https://www.linsengericht.de/rathaus-politik/ortsrecht/bebauungsplaene/",
+   "homepage": "https://www.linsengericht.de/",
+   "geoportal": null
+  },
+  "Lohfelden": {
+   "in_progress": "https://www.lohfelden.de/de/rathaus/mitteilungen/bauleitplanungen/",
+   "in_force": "https://www.lohfelden.de/de/rathaus/service/bauen-planen/",
+   "homepage": "https://www.lohfelden.de/de/",
+   "geoportal": null
+  },
+  "Lohra": {
+   "in_progress": "https://www.lohra.de/cms.php?unid=3015&PHPSESSID=33a026d74d1242049d714c513a386d6a",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534013",
+   "homepage": "http://www.lohra.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52395&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=467560,5613617,476720,5623506"
+  },
+  "Lollar": {
+   "in_progress": "https://www.lollar.de/aktuelles/bauleitplanungen/",
+   "in_force": "https://www.lollar.de/leben-wohnen/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.lollar.de/",
+   "geoportal": null
+  },
+  "Lorch": {
+   "in_progress": "https://www.lorch-rhein.de/rathaus-buerger/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.lorch-rhein.de/buergerservice/leistungen/HES:entry:641572-VLR/bebauungsplan/",
+   "homepage": "http://www.lorch-rhein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=412134,5539978,423151,5553554"
+  },
+  "Lorsch": {
+   "in_progress": "https://lorsch.de/de/bauen-umwelt/bauleitplanung/",
+   "in_force": "http://buergergis.kreis-bergstrasse.de/GISextern/synserver?project=Buergergis&stateID=ccea6975-ab2d-485e-9c68-ef6e49fd1d08&client=flex",
+   "homepage": "https://www.lorsch.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=464916,5494417,470940,5503588"
+  },
+  "Ludwigsau": {
+   "in_progress": "https://www.gemeinde-ludwigsau.de/bekanntmachungen/",
+   "in_force": null,
+   "homepage": "https://www.gemeinde-ludwigsau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40221&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=538295,5636449,559010,5649462"
+  },
+  "Löhnberg": {
+   "in_progress": "https://gemeinde-loehnberg.de/wirtschaft-gewerbe-bauen/wirtschaft-gewerbe-bauen/bebauungsplan",
+   "in_force": "https://gemeinde-loehnberg.de/wirtschaft-gewerbe-bauen/wirtschaft-gewerbe-bauen/bebauungsplan",
+   "homepage": "http://gemeinde-loehnberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=443716,5594604,452043,5604064"
+  },
+  "Lützelbach": {
+   "in_progress": null,
+   "in_force": "https://buergergis.odenwaldkreis.de/",
+   "homepage": "https://www.luetzelbach.de/",
+   "geoportal": null
+  },
+  "Mainhausen": {
+   "in_progress": "https://www.mainhausen.de/amtliche-bekanntmachungen",
+   "in_force": "https://www.mainhausen.de/bauleitplanung",
+   "homepage": "https://www.mainhausen.de/",
+   "geoportal": null
+  },
+  "Maintal": {
+   "in_progress": "https://www.maintal.de/seite/369799/bebauungsplan.html",
+   "in_force": "https://www.maintal.de/seite/369799/bebauungsplan.html",
+   "homepage": "https://www.maintal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56860&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=484262,5552534,491596,5559221"
+  },
+  "Malsfeld": {
+   "in_progress": "https://www.malsfeld.net/rathaus/amtliche-bekanntmachungen/",
+   "in_force": "https://www.malsfeld.net/leben-in-malsfeld/baugebiete/",
+   "homepage": "https://www.malsfeld.net/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=53112&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=530082,5655712,540527,5661976"
+  },
+  "Marburg": {
+   "in_progress": "https://www.marburg.de/portal/seiten/bauleitplanung-der-universitaetsstadt-marburg-900000704-23001.html",
+   "in_force": "https://www.marburg.de/buergerservice/dienstleistungen/bauleitplanung-900000195-0.html?myMedium=1",
+   "homepage": "https://www.marburg.de/",
+   "geoportal": null
+  },
+  "Meinhard": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "http://www.meinhard.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40306&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=569533,5670927,580301,5678670"
+  },
+  "Meißner": {
+   "in_progress": "https://www.gemeinde-meissner.de/bekanntmachungen/index.php",
+   "in_force": "https://www.gemeinde-meissner.de/seite/345441/bebauungspläne.html",
+   "homepage": "https://www.gemeinde-meissner.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40354&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=558671,5668974,569124,5675697"
+  },
+  "Melsungen": {
+   "in_progress": "https://www.melsungen.de/wirtschaft-standort/bauleitplanung/",
+   "in_force": null,
+   "homepage": "https://www.melsungen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40405&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=535167,5659873,548590,5670604"
+  },
+  "Mengerskirchen": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.mengerskirchen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=436922,5596653,446079,5605652"
+  },
+  "Merenberg": {
+   "in_progress": "https://www.merenberg.de/rathaus-politik/rathaus/bekanntmachungen/",
+   "in_force": "https://www.merenberg.de/bauen-wohnen-und-wirtschaft/bauen-und-wohnen/bebauungsplaene/",
+   "homepage": "https://www.merenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=440170,5592344,445707,5599489"
+  },
+  "Messel": {
+   "in_progress": null,
+   "in_force": "https://mapview.region-frankfurt.de/maps/resources/apps/BPlan/index.html?lang=de&vm=2D&s=0&r=0",
+   "homepage": "https://messel.de/",
+   "geoportal": null
+  },
+  "Michelstadt": {
+   "in_progress": "https://www.michelstadt.de/laufende-bauleitplanverfahren/",
+   "in_force": "https://www.michelstadt.de/bebauungsplaene/bebauungsplaene-id_10/?cb=1781159925",
+   "homepage": "https://www.michelstadt.de/",
+   "geoportal": null
+  },
+  "Mittenaar": {
+   "in_progress": "https://www.mittenaar.de/rathaus/veroeffentlichungen/bekanntmachungen/",
+   "in_force": "https://geoventisasslar.maps.arcgis.com/apps/webappviewer/index.html?id=7bb0fa5a85bc47c7a3138ce7e405cf17",
+   "homepage": "https://www.mittenaar.de/",
+   "geoportal": null
+  },
+  "Modautal": {
+   "in_progress": "https://www.modautal.de/rathaus/bauen-und-wohnen/bebauungsplaene/",
+   "in_force": "https://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=4&x=481650&y=5511490",
+   "homepage": "https://www.modautal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55221&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=478382,5507778,484909,5514991"
+  },
+  "Morschen": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.morschen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40495&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=537933,5652608,548558,5660760"
+  },
+  "Mossautal": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://mossautal.de/",
+   "geoportal": null
+  },
+  "Mörfelden-Walldorf": {
+   "in_progress": "https://www.moerfelden-walldorf.de/de/leben/bauen/bebauungsplaene/",
+   "in_force": "https://www.moerfelden-walldorf.de/de/leben/bauen/bebauungsplaene/",
+   "homepage": "https://www.moerfelden-walldorf.de/de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55105&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=464428,5532406,473488,5541683"
+  },
+  "Mörlenbach": {
+   "in_progress": "https://www.moerlenbach.de/verwaltung-online/verwaltung-info/rathaus-news?",
+   "in_force": "https://buergergis.kreis-bergstrasse.de/EXTERN/synserver?project=BuergerGIS&client=flexjs",
+   "homepage": "https://www.moerlenbach.de/",
+   "geoportal": null
+  },
+  "Mücke": {
+   "in_progress": "https://gemeinde-muecke.de/wirtschaft-bauen/bauleitplanung.html",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "https://gemeinde-muecke.de/wirtschaft-bauen/bauleitplanung.html",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57947&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=495876,5601562,510157,5615077"
+  },
+  "Mühlheim am Main": {
+   "in_progress": "http://www.muehlheim.de/bauleitplanverfahren",
+   "in_force": "https://www.muehlheim.de/leben-wohnen/wohnen-bauen/bauen-stadtentwicklung/bebauungsplaene/",
+   "homepage": "https://www.muehlheim.de/",
+   "geoportal": null
+  },
+  "Mühltal": {
+   "in_progress": "https://www.muehltal.de/muehltal/buerger-service/aktuelles/bekanntmachungen/",
+   "in_force": "https://www.muehltal.de/muehltal/buerger-service/verwaltung/buergerservice-finden/bauangelegenheiten/bebauungsplaene/",
+   "homepage": "https://www.muehltal.de/muehltal/",
+   "geoportal": null
+  },
+  "Münchhausen": {
+   "in_progress": "https://www.gemeinde-muenchhausen.de/rathaus-politik/bekanntmachungen/amtliche-bekanntmachungen/",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534015",
+   "homepage": "https://www.gemeinde-muenchhausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52405&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=472047,5641350,482489,5649522"
+  },
+  "Münster (Hessen)": {
+   "in_progress": "https://www.muenster-hessen.de/wirtschaft-gewerbe/bebauungsplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.muenster-hessen.de/wirtschaft-gewerbe/bebauungsplaene/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.muenster-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55214&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=483492,5528135,493960,5532370"
+  },
+  "Münzenberg": {
+   "in_progress": "https://www.muenzenberg.de/ver%C3%B6ffentlichungen.html",
+   "in_force": "https://www.muenzenberg.de/bauleitpl%C3%A4ne-530.html",
+   "homepage": "https://www.muenzenberg.de/",
+   "geoportal": null
+  },
+  "Nauheim": {
+   "in_progress": "https://www.nauheim.de/Bauen-Umwelt-Entwicklung/Aktuelle-Bebauungsvorhaben/",
+   "in_force": "https://www.nauheim.de/Bauen-Umwelt-Entwicklung/Bauleitplanung/Bebauungspl%C3%A4ne/",
+   "homepage": "https://www.nauheim.de/",
+   "geoportal": null
+  },
+  "Naumburg": {
+   "in_progress": "https://www.naumburg.eu/stadt-buergerservice/service/bauleitplanung/oeffentlichkeits-und-behoerdenbeteiligung-nach-4a-baugesetzbuch",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=502466.8258%2C5670540.37",
+   "homepage": "https://www.naumburg.eu/",
+   "geoportal": null
+  },
+  "Neckarsteinach": {
+   "in_progress": "https://www.neckarsteinach.com/rathaus-service/bekanntmachungen",
+   "in_force": "https://buergergis.kreis-bergstrasse.de/EXTERN/synserver?project=BuergerGIS&client=flexjs",
+   "homepage": "https://www.neckarsteinach.com/startseite",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=485584,5471408,492323,5478112"
+  },
+  "Nentershausen": {
+   "in_progress": "https://www.nentershausen.de/bekanntmachungen/",
+   "in_force": null,
+   "homepage": "https://www.nentershausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40513&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=560907,5645478,570322,5656103"
+  },
+  "Neu-Anspach": {
+   "in_progress": "https://www.neu-anspach.de/bauen-umwelt/stadtentwicklung-stadtplanung/bebauungsplaene/bebauungsplaene-im-verfahren/",
+   "in_force": "https://www.neu-anspach.de/bauen-umwelt/stadtentwicklung-stadtplanung/bebauungsplaene/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.neu-anspach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=462213,5566064,468403,5576233"
+  },
+  "Neu-Eichenberg": {
+   "in_progress": "http://www.neu-eichenberg.de/news/1/480941/nachrichten/480941.html",
+   "in_force": null,
+   "homepage": "https://www.neu-eichenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40532&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=559155,5688834,564928,5697038"
+  },
+  "Neu-Isenburg": {
+   "in_progress": "https://neu-isenburg.de/leben_und_wohnen/bauen_und_verkehr/bebauungsplaene/im-verfahren",
+   "in_force": "https://neu-isenburg.de/leben_und_wohnen/bauen_und_verkehr/bebauungsplaene/rechtskraeftig",
+   "homepage": "https://neu-isenburg.de/",
+   "geoportal": null
+  },
+  "Neuberg": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://neuberg.eu/",
+   "geoportal": null
+  },
+  "Neuenstein": {
+   "in_progress": "https://www.neuenstein.net/aktuelles.html",
+   "in_force": "https://www.neuenstein.net/aktuelles.html",
+   "homepage": "https://www.neuenstein.net/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40558&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=533914,5635222,546191,5644889"
+  },
+  "Neuental": {
+   "in_progress": "https://www.neuental.de/amtliche-bekanntmachungen.html",
+   "in_force": "https://www.neuental.de/bebauungsplaene.html",
+   "homepage": "https://www.neuental.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40615&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=512086,5644889,520440,5654674"
+  },
+  "Neuhof": {
+   "in_progress": "https://www.neuhof-fulda.de/leben-wohnen/wohnen/bauen/bauleitplanung/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=58304&center=541006,5591405&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.neuhof-fulda.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=62139&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=531960,5586356,549695,5596410"
+  },
+  "Neukirchen": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.neukirchen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40644&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=519392,5630487,529913,5641550"
+  },
+  "Neustadt": {
+   "in_progress": "https://www.neustadt-hessen.de/leben-stadtinfo/bauen-und-wohnen/bebauungsplaene-im-entwurf.html",
+   "in_force": "http://geoventisasslar.maps.arcgis.com/apps/webappviewer/index.html?id=0b55a40b685444f38234ab3462d16736",
+   "homepage": "https://neustadt-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52417&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=501747,5629601,510622,5641248"
+  },
+  "Nidda": {
+   "in_progress": "https://www.nidda.de/leben/bauen-wohnen/bauflaechen-in-der-entwicklung/",
+   "in_force": "https://www.nidda.de/leben/bauen-wohnen/baurecht-und-bebauungsplaene/",
+   "homepage": "https://www.nidda.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=492904,5580682,508984,5594214"
+  },
+  "Niddatal": {
+   "in_progress": "https://www.niddatal.de/index_main.php?unid=1233",
+   "in_force": "https://www.niddatal.de/index_main.php?unid=1233",
+   "homepage": "https://www.niddatal.de/",
+   "geoportal": null
+  },
+  "Nidderau": {
+   "in_progress": "https://www.nidderau.de/rathaus-service/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.nidderau.de/leben-wohnen/bauen/#bebauungsplaene",
+   "homepage": "https://www.nidderau.de/",
+   "geoportal": null
+  },
+  "Niedenstein": {
+   "in_progress": "https://www.niedenstein.de/rathaus/aktuelles/bekanntmachungen-b-plaene/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-niedenstein.html",
+   "homepage": "https://www.niedenstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40756&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=518470,5670406,524696,5678120"
+  },
+  "Niederaula": {
+   "in_progress": "https://www.niederaula.de/seite/362745/Bebauungspl%C3%A4ne.html",
+   "in_force": "https://www.niederaula.de/seite/362745/Bebauungspl%C3%A4ne.html",
+   "homepage": "https://www.niederaula.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40799&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=535926,5623035,549887,5632512"
+  },
+  "Niederdorfelden": {
+   "in_progress": null,
+   "in_force": "https://www.niederdorfelden.de/seite/649591/bebaungspl%C3%A4ne.html#content",
+   "homepage": "https://www.niederdorfelden.de/",
+   "geoportal": null
+  },
+  "Niedernhausen": {
+   "in_progress": "https://www.niedernhausen.de/bauen-planen-wohnen/bebauungsplaene-bauleitplanverfahren/",
+   "in_force": "https://www.niedernhausen.de/bauen-planen-wohnen/bebauungsplaene-bauleitplanverfahren/",
+   "homepage": "https://www.niedernhausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=444823,5554922,455015,5561259"
+  },
+  "Nieste": {
+   "in_progress": "https://www.nieste.de/leben-wohnen/bauleitplanung/",
+   "in_force": "https://www.nieste.de/leben-wohnen/bauleitplanung/",
+   "homepage": "https://www.nieste.de/",
+   "geoportal": null
+  },
+  "Niestetal": {
+   "in_progress": "https://www.niestetal.de/gv_niestetal/Bauen & Klimaschutz/Bauen/Aktuelle Bauleitplanung/",
+   "in_force": "https://www.niestetal.de/gv_niestetal/Bauen & Klimaschutz/Bauen/Bebauungspl%c3%a4ne/",
+   "homepage": "https://www.niestetal.de/gv_niestetal/",
+   "geoportal": null
+  },
+  "Nüsttal": {
+   "in_progress": "https://www.nuesttal.de/rathaus/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=68966&center=561411,5611558&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.nuesttal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=62407&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=556052,5606864,565557,5617755"
+  },
+  "Ober-Mörlen": {
+   "in_progress": "https://www.ober-moerlen.de/rathaus-politik/aktuelles/pressemitteilungen/2025/maerz/abrundungssatzung-hinter-dem-schafhof-langenhain-ziegenberg-oeffentliche-bekanntmachung-der-offenlage-1/",
+   "in_force": "https://www.ober-moerlen.de/bauen-wohnen-umwelt/bauen/bebauungsplaene/",
+   "homepage": "https://ober-moerlen.de/",
+   "geoportal": null
+  },
+  "Ober-Ramstadt": {
+   "in_progress": "https://www.ober-ramstadt.de/bauen-und-umwelt/bebauungsplaene/bpl-und-fnp-im-verfahren/",
+   "in_force": "https://www.ober-ramstadt.de/bauen-und-umwelt/bebauungsplaene/rechtskraeftige-bpl-und-fnp/",
+   "homepage": "https://www.ober-ramstadt.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55220&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=477842,5513670,485640,5523465"
+  },
+  "Oberaula": {
+   "in_progress": null,
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-oberaula.html",
+   "homepage": "https://www.oberaula.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=528474,5628728,536497,5638234"
+  },
+  "Obertshausen": {
+   "in_progress": "https://www.obertshausen.de/de/aktuelles-1/oeffentliche-bekanntmachungen",
+   "in_force": "https://www.obertshausen.de/index.php?id=398",
+   "homepage": "https://www.obertshausen.de/de/startseite",
+   "geoportal": null
+  },
+  "Oberursel (Taunus)": {
+   "in_progress": "https://www.oberursel.de/de/rathaus/buergerbeteiligung/formelle-buergerbeteiligung/offenlage-bplaene/",
+   "in_force": "https://geo01.hochtaunuskreis.net/portal/apps/webappviewer/index.html?id=75a0a239b4a94203817776a9d286733b",
+   "homepage": "https://www.oberursel.de/de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=461026,5557314,474218,5566023"
+  },
+  "Oberzent": {
+   "in_progress": "https://www.stadt-oberzent.de/stadtleben/bauen-wohnen/bauleitplanung/",
+   "in_force": "https://buergergis.odenwaldkreis.de/",
+   "homepage": "https://www.stadt-oberzent.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55114&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490821,5479769,509166,5495365"
+  },
+  "Oestrich-Winkel": {
+   "in_progress": "https://www.oestrich-winkel.de/rathaus-buergerservice/aktuelles/bekanntmachungen/",
+   "in_force": "https://www.oestrich-winkel.de/leben-in-oestrich-winkel/wohnen-bauen/bebauungsplaene/#accordion-1-0",
+   "homepage": "https://www.oestrich-winkel.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=422152,5537281,432258,5551714"
+  },
+  "Offenbach am Main": {
+   "in_progress": "http://www.offenbach.de/auslage",
+   "in_force": "http://www.offenbach.de/bebauungsplan",
+   "homepage": "https://www.offenbach.de/",
+   "geoportal": null
+  },
+  "Ortenberg": {
+   "in_progress": "https://www.ortenberg.net/seite/838976/bebauungspl%C3%A4ne-im-verfahren.html",
+   "in_force": "https://gis.wetterau.de/GISWetterau/synserver?client=core&project=GISBPlan&x=490692,55&y=5577788,65&scale=300000",
+   "homepage": "https://www.ortenberg.net/",
+   "geoportal": null
+  },
+  "Ottrau": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.ottrau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40899&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=522139,5624641,533585,5633142"
+  },
+  "Otzberg": {
+   "in_progress": "https://www.otzberg.de/rathaus-politik/aktuelles/bekanntmachungen/",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=7&x=492596&y=5520108",
+   "homepage": "https://www.otzberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55107&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=489102,5514953,497777,5524152"
+  },
+  "Petersberg": {
+   "in_progress": "https://www.petersberg.de/index_main.php?unid=2959&websiteid=petersberg&PHPSESSID=2943ae64f431724fc977b5882d91dfac",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=285562&center=552500,5607500",
+   "homepage": "https://www.petersberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=62692&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=549309,5599494,556287,5609317"
+  },
+  "Pfungstadt": {
+   "in_progress": "https://www.pfungstadt.de/bekanntmachungen",
+   "in_force": "https://gmsck13.kc-systemhaus.de/BMApp/?project=B%C3%BCrgerportal&legend=Hessen&rotation=0.00&scale=129513&center=484000,5523500",
+   "homepage": "https://www.pfungstadt.de/",
+   "geoportal": null
+  },
+  "Philippsthal (Werra)": {
+   "in_progress": null,
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-philippsthal.html",
+   "homepage": "http://www.philippsthal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40931&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=563128,5630929,573121,5635727"
+  },
+  "Pohlheim": {
+   "in_progress": "https://www.pohlheim.de/bauen-und-verkehr/wohnen-und-bauen/bauleitplanverfahren-in-der-offenlage/",
+   "in_force": "https://www.pohlheim.de/bauen-und-verkehr/wohnen-und-bauen/bebauungsplaene/",
+   "homepage": "https://www.pohlheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56439&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=477913,5591465,485094,5600703"
+  },
+  "Poppenhausen (Wasserkuppe)": {
+   "in_progress": "https://www.poppenhausen-wasserkuppe.de/de/bauen-wohnen/bauen-und-planen/bebauungsplaene-im-verfahren/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=36623&center=562156,5593679&mapFavorite=Bauleitplanung",
+   "homepage": "https://www.poppenhausen-wasserkuppe.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=63447&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=558225,5589718,567438,5598020"
+  },
+  "Rabenau": {
+   "in_progress": "https://www.gemeinde-rabenau.de/category/startseite/",
+   "in_force": "https://www.gemeinde-rabenau.de/category/rathaus/bebauungsplan/",
+   "homepage": "http://www.rabenau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55772&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=487831,5608681,496834,5617505"
+  },
+  "Ranstadt": {
+   "in_progress": "https://www.ranstadt.de/gemeinde-politik/bauen-wohnen/bebauungsplaene/bplaene-in-aufstellung/",
+   "in_force": "https://www.ranstadt.de/gemeinde-politik/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.ranstadt.de/",
+   "geoportal": null
+  },
+  "Rasdorf": {
+   "in_progress": "https://www.rasdorf.de/amtliche-bekanntmachungen/",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=53351&center=564723,5618111&mapFavorite=Bauleitplanung",
+   "homepage": "https://rasdorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=62489&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=560024,5613736,566434,5623326"
+  },
+  "Raunheim": {
+   "in_progress": "https://www.raunheim.de/seite/de/stadtverwaltung/5471/-/Aktuelle_Bauleitplanverfahren.html",
+   "in_force": "https://www.raunheim.de/seite/de/stadtverwaltung/2975/-/Rechtskraeftige_Bebauungsplaene.html",
+   "homepage": "http://www.raunheim.de/",
+   "geoportal": null
+  },
+  "Rauschenberg": {
+   "in_progress": "https://www.rauschenberg.de/bauen-wirtschaft/bebauungsplaene",
+   "in_force": "https://www.rauschenberg.de/bauen-wirtschaft/bebauungsplaene",
+   "homepage": "https://www.rauschenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52427&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=486552,5634102,501438,5645862"
+  },
+  "Reichelsheim (Odenwald)": {
+   "in_progress": "https://www.reichelsheim.de/leben-in-reichelsheim/bauen-wohnen/bauleitplanung/",
+   "in_force": null,
+   "homepage": "http://www.reichelsheim.de/",
+   "geoportal": null
+  },
+  "Reichelsheim (Wetterau)": {
+   "in_progress": "https://www.stadt-reichelsheim.de/leben-wohnen/bauen-wohnen/bauen/bauleitplanverfahren/",
+   "in_force": "https://www.stadt-reichelsheim.de/leben-wohnen/bauen-wohnen/bauen/bebauungsplaene/",
+   "homepage": "http://www.stadt-reichelsheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58608&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=485653,5575198,495620,5580660"
+  },
+  "Reinhardshagen": {
+   "in_progress": null,
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=531893.7317%2C5701618",
+   "homepage": "https://www.reinhardshagen.de/",
+   "geoportal": null
+  },
+  "Reinheim": {
+   "in_progress": "https://www.reinheim.de/verwaltung-buergerservice/oeffentlichkeitsarbeit/oeffentliche-bekanntmachungen/",
+   "in_force": "http://gmsc.ladadi.de/buergerportal/wepm.aspx?site=GMSC&project=Buergerportal&lang=de-de&mv=0b723b8a-53a2-49a1-8e10-a44e767624e5&zl=4&x=487849,75&y=5519642,11",
+   "homepage": "https://www.reinheim.de/",
+   "geoportal": null
+  },
+  "Reiskirchen": {
+   "in_progress": "https://www.gemeinde-reiskirchen.de/bauen/beteiligungsverfahren/",
+   "in_force": "https://www.gemeinde-reiskirchen.de/bauen/bebauungsplaene/",
+   "homepage": "http://www.gemeinde-reiskirchen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55842&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=485990,5599506,494681,5608890"
+  },
+  "Riedstadt": {
+   "in_progress": "https://www.riedstadt.de/rathaus/offenlagen/bauleitplanung/bebauungsplaene.html",
+   "in_force": "http://www.geoportal-riedstadt.de/",
+   "homepage": "http://www.riedstadt.de/",
+   "geoportal": null
+  },
+  "Rimbach": {
+   "in_progress": "https://www.rimbach-odw.de/leben-wohnen/bauen-wohnen/offenlage-planverfahren",
+   "in_force": "https://buergergis.kreis-bergstrasse.de/EXTERN/synserver?project=BuergerGIS&client=flexjs",
+   "homepage": "https://www.rimbach-odw.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=478858,5492508,486297,5501866"
+  },
+  "Ringgau": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.ringgau.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=40975&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=568952,5655917,581018,5664939"
+  },
+  "Rockenberg": {
+   "in_progress": "https://www.rockenberg.de/bauen-wohnen/bauleitplanungen-bebauungspl%C3%A4ne/",
+   "in_force": "https://www.rockenberg.de/bauen-wohnen/bauleitplanungen-bebauungspl%C3%A4ne/rechtskr%C3%A4ftige-bebauungspl%C3%A4ne/",
+   "homepage": "http://www.rockenberg.de/",
+   "geoportal": null
+  },
+  "Rodenbach": {
+   "in_progress": "https://www.rodenbach.de/Leben-Wohnen/Bauen-Wohnen/Bauleitplanung",
+   "in_force": null,
+   "homepage": "https://www.rodenbach.de/",
+   "geoportal": null
+  },
+  "Rodgau": {
+   "in_progress": "https://he.bauleitplanung-online.de/",
+   "in_force": "https://buergergis.kreis-offenbach.de//apps/bplan/bplan_online.htm",
+   "homepage": "http://www.rodgau.de/",
+   "geoportal": null
+  },
+  "Romrod": {
+   "in_progress": "https://www.romrod.de/rathaus/bauleitplanung/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.romrod.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56837&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=509938,5611701,519184,5621315"
+  },
+  "Ronneburg": {
+   "in_progress": "https://www.ronneburg.eu/gemeinde-ronneburg/aktuelles/amtliche-bekanntmachungen/seite-1/suche-none",
+   "in_force": "https://www.ronneburg.eu/leben-wohnen/bauen-und-grundstuecke/bebauungsplaene",
+   "homepage": "https://www.ronneburg.eu/startseite",
+   "geoportal": null
+  },
+  "Ronshausen": {
+   "in_progress": "https://www.ronshausen.de/",
+   "in_force": null,
+   "homepage": "https://www.ronshausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41005&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=558257,5638720,565446,5647771"
+  },
+  "Rosbach v. d. Höhe": {
+   "in_progress": "https://www.rosbach-hessen.de/wirtschaft-bauen/bauleitplanung/bebauungsplaene-in-aufstellung/",
+   "in_force": "https://www.rosbach-hessen.de/wirtschaft-bauen/bauleitplanung/rechtsgueltige-bebauungsplaene/",
+   "homepage": "http://www.rosbach-hessen.de/",
+   "geoportal": null
+  },
+  "Rosenthal": {
+   "in_progress": null,
+   "in_force": "https://www.rosenthaler.de/seite/387406/bebauungspläne-online.html",
+   "homepage": "https://www.rosenthaler.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48454&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=480865,5644495,494330,5651351"
+  },
+  "Rotenburg an der Fulda": {
+   "in_progress": "https://www.rotenburg.de/rathaus-politik/veroeffentlichungen/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.rotenburg.de/leben-wohnen/bauen-wohnen/bebauungsplaene/",
+   "homepage": "http://www.rotenburg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42019&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=545949,5644371,556486,5659433"
+  },
+  "Roßdorf": {
+   "in_progress": "https://www.rossdorf.de/verwaltung-b%C3%BCrgerservice-politik/ausschreibung.html",
+   "in_force": "https://www.rossdorf.de/bauen-umwelt/bebauungspl%C3%A4ne.html",
+   "homepage": "https://www.rossdorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55111&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=480246,5521607,486243,5526687"
+  },
+  "Runkel": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.runkel-lahn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=434895,5581910,446078,5590329"
+  },
+  "Rödermark": {
+   "in_progress": "https://roedermark.de/bauen-und-umwelt/laufende-bauleitplanverfahren-bekanntmachungen/",
+   "in_force": "https://buergergis.kreis-offenbach.de/",
+   "homepage": "http://www.roedermark.de/",
+   "geoportal": null
+  },
+  "Rüdesheim am Rhein": {
+   "in_progress": "https://www.stadt-ruedesheim.de/seite/716745/beteiligung-der-%C3%B6ffentlichkeit-nicht-rechtskr%C3%A4ftige-bauleitplanungen.html",
+   "in_force": "https://www.stadt-ruedesheim.de/seite/622757/rechtskr%C3%A4ftige-bebauungspl%C3%A4ne-und-fl%C3%A4chennutzungspl%C3%A4ne.html",
+   "homepage": "https://www.stadt-ruedesheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=416801,5536092,424562,5548786"
+  },
+  "Rüsselsheim am Main": {
+   "in_progress": "https://www.ruesselsheim.de/rathaus/ortsrecht/bebauungsplaene/offenlage-im-bebauungsplan-verfahren",
+   "in_force": "http://www.ruesselsheim.de/bebauungsplaene0.html",
+   "homepage": "http://www.ruesselsheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55104&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=453832,5531980,467718,5541541"
+  },
+  "Schaafheim": {
+   "in_progress": "https://www.schaafheim.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.schaafheim.de/bauen-wohnen-umwelt/bauleitplanverfahren/",
+   "homepage": "https://www.schaafheim.de/",
+   "geoportal": null
+  },
+  "Schauenburg": {
+   "in_progress": "https://www.gemeinde-schauenburg.de/bauen-wirtschaft/bebauungsplaene/bebauungsplaene-im-verfahren",
+   "in_force": "https://www.gemeinde-schauenburg.de/bauen-wirtschaft/bebauungsplaene/bebauungsplaene-rechtskraeftig",
+   "homepage": "https://www.gemeinde-schauenburg.de/",
+   "geoportal": null
+  },
+  "Schenklengsfeld": {
+   "in_progress": null,
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-schenklengsfeld.html",
+   "homepage": "https://www.schenklengsfeld.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41887&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=551438,5626841,564080,5635078"
+  },
+  "Schlangenbad": {
+   "in_progress": "https://www.schlangenbad.de/auslegungen-zur-bauleitplanung.jsp",
+   "in_force": "https://www.schlangenbad.de/bauleitplanung.jsp",
+   "homepage": "https://www.schlangenbad.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=425312,5546362,438322,5553788"
+  },
+  "Schlitz": {
+   "in_progress": "https://www.schlitz.de/aktuelles/bauleitplaene/bauleitplaene-im-verfahren/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "https://www.schlitz.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55138&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=531637,5606108,545932,5623975"
+  },
+  "Schlüchtern": {
+   "in_progress": "https://www.schluechtern.de/bauen-wirtschaft/bebauungsplaene/",
+   "in_force": "https://www.schluechtern.de/bauen-wirtschaft/bebauungsplaene/",
+   "homepage": "https://www.schluechtern.de/",
+   "geoportal": null
+  },
+  "Schmitten": {
+   "in_progress": "https://www.schmitten.de/leben-wohnen/bauen-stadtentwicklung/offenlage-von-bebauungsplaenen-im-aufstellungsverfahren/",
+   "in_force": "https://www.schmitten.de/leben-wohnen/bauen-stadtentwicklung/bebauungsplaene/",
+   "homepage": "https://www.schmitten.de",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=456814,5563881,464178,5573025"
+  },
+  "Schotten": {
+   "in_progress": "https://www.schotten.de/leben-wohnen/bauen-wohnen/bauen-in-schotten/aktuelle-bauleitplanverfahren/",
+   "in_force": "https://www.schotten.de/leben-wohnen/bauen-wohnen/bauen-in-schotten/bebauungsplaene/",
+   "homepage": "https://www.schotten.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55235&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=502856,5585811,519185,5599734"
+  },
+  "Schrecksbach": {
+   "in_progress": "https://www.schrecksbach.info/amtliche-bekanntmachungen/",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-schrecksbach.html",
+   "homepage": "https://www.schrecksbach.info/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41141&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=516214,5627280,523839,5635593"
+  },
+  "Schwalbach am Taunus": {
+   "in_progress": "https://www.schwalbach.de/Satzungen/Bebauungsplaende-im-Verfahren.htm",
+   "in_force": "https://www.schwalbach.de/Satzungen/Bebauungsplaene.htm",
+   "homepage": "https://www.schwalbach.de/",
+   "geoportal": null
+  },
+  "Schwalmstadt": {
+   "in_progress": "https://schwalmstadt.de/buergerinformationen/buergerservice-rathaus-politik/rathaus/bauleitplanung.html",
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-schwalmstadt.html",
+   "homepage": "https://schwalmstadt.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=42729&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=507634,5634482,521257,5647047"
+  },
+  "Schwalmtal": {
+   "in_progress": "https://schwalmtal-hessen.de/wirtschaftundbauen/bauleitplanung/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "https://schwalmtal-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56839&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=516561,5608608,526833,5620938"
+  },
+  "Schwarzenborn": {
+   "in_progress": "https://www.schwarzenborn.de/rathaus-politik/aktuelles/amtlichen-bekanntmachungen/",
+   "in_force": "https://www.schwarzenborn.de/bauen-gewerbe/bebauungsplaene/",
+   "homepage": "https://www.schwarzenborn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41172&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=527656,5636483,534771,5642669"
+  },
+  "Schöffengrund": {
+   "in_progress": "https://www.schoeffengrund.de/rathaus-politik/aktuelles/neues-aus-schoeffengrund/bauleitplanung-der-gemeinde-schoeffengrund/",
+   "in_force": "https://schoeffengrund.maps.arcgis.com/apps/webappviewer/index.html?id=8c39428bfd094a299d1ec9aa5c8cfd43",
+   "homepage": "http://www.schoeffengrund.de",
+   "geoportal": null
+  },
+  "Schöneck": {
+   "in_progress": "https://www.schoeneck.de/leben-wohnen/bauen-wohnen/bauen/offenlage-bebauungsplanverfahren/",
+   "in_force": "https://www.schoeneck.de/leben-wohnen/bauen-wohnen/bauen/bebauungsplaene/",
+   "homepage": "https://www.schoeneck.de/",
+   "geoportal": null
+  },
+  "Seeheim-Jugenheim": {
+   "in_progress": "https://www.seeheim-jugenheim.de/rathaus-buerger/aktuelles/oeffentliche-bekanntmachungen/",
+   "in_force": "https://www.seeheim-jugenheim.de/rathaus-buerger/verwaltung/stadtentwicklung-staedtebauliche-planung-umwelt-klima/bauantragswesen/",
+   "homepage": "https://www.seeheim-jugenheim.de",
+   "geoportal": null
+  },
+  "Seligenstadt": {
+   "in_progress": "https://www.seligenstadt.de/buergerservice/aktuelle-bauleitplanung",
+   "in_force": "https://buergergis.kreis-offenbach.de/apps/bplan/bplan_online.htm",
+   "homepage": "https://www.seligenstadt.de/",
+   "geoportal": null
+  },
+  "Selters (Taunus)": {
+   "in_progress": "https://www.selters-taunus.de/rathaus-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.selters-taunus.de/rathaus-politik/bauen/",
+   "homepage": "https://www.selters-taunus.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=442901,5574809,454642,5581846"
+  },
+  "Siegbach": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.siegbach.de/",
+   "geoportal": null
+  },
+  "Sinn": {
+   "in_progress": "https://gemeindesinn.de/rathaus-aktuelles/oeffentliche-bekanntmachungen.html",
+   "in_force": "https://www.gemeindesinn.de/bauen-gewerbe/bebauungsplaene.html",
+   "homepage": "https://www.gemeindesinn.de/",
+   "geoportal": null
+  },
+  "Sinntal": {
+   "in_progress": "https://www.sinntal.de/rathaus/bauleitplanung/index.html",
+   "in_force": "https://www.sinntal.de/rathaus/bauleitplanung/bebauungsplaene-rechtskraeftig/index.html",
+   "homepage": "https://www.sinntal.de",
+   "geoportal": null
+  },
+  "Solms": {
+   "in_progress": "https://www.solms.de/bauen-wirtschaft/bauen/aktuelle-offenlagen-in-bauleitplanverfahren/",
+   "in_force": "https://www.solms.de/bauen-wirtschaft/bauen/bebauungsplaene/",
+   "homepage": "https://solms.de/",
+   "geoportal": null
+  },
+  "Sontra": {
+   "in_progress": "https://www.sontra.de/bekanntmachungen/",
+   "in_force": "http://www.geoportal.hessen.de/portal/karten.html?LAYER%5bzoom%5d=1&LAYER%5bid%5d=41201",
+   "homepage": "https://www.sontra.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41201&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=557539,5649426,574256,5663950"
+  },
+  "Spangenberg": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.spangenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41260&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=540771,5657776,554672,5669345"
+  },
+  "Stadtallendorf": {
+   "in_progress": "https://www.stadtallendorf.de/Leben/Bauen-Wohnen/%C3%96ffentlichkeitsbeteiligung",
+   "in_force": "https://stadtallendorf.maps.arcgis.com/apps/webappviewer/index.html?id=9e9e391003064e4299ef12971e60cd10",
+   "homepage": "https://stadtallendorf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52436&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=496468,5622180,506971,5639844"
+  },
+  "Staufenberg": {
+   "in_progress": "https://www.staufenberg.de/seite/de/stadt/4940/-/Amtliche_Bekanntmachungen.html",
+   "in_force": "https://www.staufenberg.de/seite/de/stadt/5128/-/Bauleitplanungen_ab_2017.html",
+   "homepage": "https://www.staufenberg.de/seite/de/stadt/02/WB/Startseite.html",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56677&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=480098,5609102,486488,5616079"
+  },
+  "Steffenberg": {
+   "in_progress": "https://www.steffenberg.de/rathaus-politik-buergerservice/rathaus/amtliche-bekanntmachung.html",
+   "in_force": null,
+   "homepage": "https://www.steffenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52442&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=457288,5628217,465066,5634886"
+  },
+  "Steinau an der Straße": {
+   "in_progress": "https://www.steinau.eu/index_main.php?unid=2693&PHPSESSID=20c0fc999b26fdcfa2f58ec73038a651",
+   "in_force": "https://www.steinau.eu/index_main.php?unid=4758&websiteid=default&PHPSESSID=20c0fc999b26fdcfa2f58ec73038a651",
+   "homepage": "https://www.steinau.eu/index_main.php?websiteid=default&PHPSESSID=20c0fc999b26fdcfa2f58ec73038a651",
+   "geoportal": null
+  },
+  "Steinbach": {
+   "in_progress": "https://www.stadt-steinbach.de/leben-wohnen/bauen-wohnen/bauleitplanung/bebauungsplaene/b-plaene-im-verfahren/",
+   "in_force": "https://www.stadt-steinbach.de/leben-wohnen/bauen-wohnen/bauleitplanung/bebauungsplaene/rechtskraeftige-b-plaene/",
+   "homepage": "https://www.stadt-steinbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=467698,5556021,470709,5560412"
+  },
+  "Stockstadt": {
+   "in_progress": "https://stockstadt.de/ova_doc/amtliche-bekanntmachungen/",
+   "in_force": "https://stockstadt.de/?s=Bebauungsplan",
+   "homepage": "https://stockstadt.de/",
+   "geoportal": null
+  },
+  "Sulzbach": {
+   "in_progress": "https://www.sulzbach-taunus.de/kundenservice-rathaus/verwaltung/fachbereiche/planung-bauen-liegenschaften/bebauungsplaene-in-aufstellung",
+   "in_force": "https://www.sulzbach-taunus.de/kundenservice-rathaus/verwaltung/fachbereiche/planung-bauen-liegenschaften/bebauungsplaene-rechtskraeftig",
+   "homepage": "https://www.sulzbach-taunus.de/",
+   "geoportal": null
+  },
+  "Söhrewald": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.soehrewald.eu/",
+   "geoportal": null
+  },
+  "Tann": {
+   "in_progress": "https://tann-rhoen.de/leben-und-arbeiten-in-tann/bauen-und-wohnen/bauleitplanung-/-fn-plan-online",
+   "in_force": "https://gmsck09.kc-systemhaus.de/BMApp/Landkreis_Fulda/mapfavorites?project=B%C3%BCrgerportal&legend=Landkreis%20Fulda&rotation=0.000&scale=47695&center=569198,5608688&mapFavorite=Bauleitplanung",
+   "homepage": "http://www.tann-rhoen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=63891&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=566981,5603273,576595,5614345"
+  },
+  "Taunusstein": {
+   "in_progress": "https://www.taunusstein.de/portal/dokumenteplus-900000067-29880.html?naviID=900000167&brotID=&ordner=1&containerSort=0&schwelle_zuklappen=0&titel=Bebauungspl%C3%A4ne",
+   "in_force": "https://www.taunusstein.de/portal/dokumenteplus-900000058-29880.html?naviID=900000167&brotID=&ordner=1&containerSort=0&schwelle_zuklappen=0&titel=Bebauungspl%C3%A4ne",
+   "homepage": "https://www.taunusstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=435545,5549421,445942,5563558"
+  },
+  "Trebur": {
+   "in_progress": "https://trebur.de/leben-in-trebur/amtliche-bekanntmachungen.html",
+   "in_force": "http://trebur.de/gemeinde-politik/bauleitplanung.html",
+   "homepage": "http://www.trebur.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55105&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=452658,5523341,460286,5534163"
+  },
+  "Trendelburg": {
+   "in_progress": "https://www.trendelburg.de/rathaus-und-politik/amtliche-bekanntmachungen?",
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=518765.0805%2C5709545. 4584%2C539085.1211%2C5718567.7681%2C25832",
+   "homepage": "https://www.trendelburg.de/",
+   "geoportal": null
+  },
+  "Twistetal": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.gemeinde-twistetal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48470&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=490538,5681570,503339,5692549"
+  },
+  "Ulrichstein": {
+   "in_progress": "https://www.ulrichstein.de/",
+   "in_force": "https://www.geoportal-vogelsberg.de/de/bebauungsplaene.html",
+   "homepage": "http://www.ulrichstein.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=50615&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=507412,5597996,518442,5607672"
+  },
+  "Usingen": {
+   "in_progress": "https://www.usingen.de/bauen-umwelt/planen-bauen/staedtebauliche-gebietsentwicklung/",
+   "in_force": "https://www.usingen.de/bauen-umwelt/planen-bauen/staedtebauliche-gebietsentwicklung/",
+   "homepage": "http://www.usingen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=459715,5572512,472409,5583020"
+  },
+  "Vellmar": {
+   "in_progress": "https://www.vellmar.de/Bauen-und-Wohnen/Bauleitplanung.htm",
+   "in_force": "https://www.vellmar.de/Stadt-Info/Bauen-und-Wohnen/Bebauungsplaene.htm",
+   "homepage": "https://www.vellmar.de/",
+   "geoportal": null
+  },
+  "Viernheim": {
+   "in_progress": "https://www.viernheim.de/leben-bauen-umwelt-bildung/bauen-in-viernheim/bebauungsplaene/bebauungsplaene-im-verfahren.html",
+   "in_force": "https://buergergis.kreis-bergstrasse.de/EXTERN/synserver?project=BuergerGIS&client=flexjs",
+   "homepage": "https://www.viernheim.de/index.html",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=463500,5485263,472475,5493550"
+  },
+  "Villmar": {
+   "in_progress": "https://www.marktflecken-villmar.de/rathaus/bauamt-bauleitplanung",
+   "in_force": null,
+   "homepage": "https://marktflecken-villmar.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=440062,5578701,450130,5587901"
+  },
+  "Volkmarsen": {
+   "in_progress": "https://www.volkmarsen.de/leben-wohnen/bauleitplanung/",
+   "in_force": "https://www.gdi-nordhessen.de/de/viewer-bplan-volkmarsen.html",
+   "homepage": "http://www.volkmarsen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48565&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=501858,5689475,512136,5701646"
+  },
+  "Vöhl": {
+   "in_progress": "https://www.voehl.de/index.php/aktuelles/amtliche-bekanntmachungen",
+   "in_force": "https://www.voehl.de/index.php/gemeinde-verwaltung/dienstleistungen/6995-kartenviewer-bebauungsplaene",
+   "homepage": "https://www.voehl.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48505&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=486960,5661697,500013,5677408"
+  },
+  "Wabern": {
+   "in_progress": "https://www.wabern.de/buergerservice-rathaus/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.wabern.de/buergerservice-rathaus/bauen-wohnen/bebauungsplaene/",
+   "homepage": "https://www.wabern.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=43154&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=518604,5656522,530358,5664808"
+  },
+  "Wald-Michelbach": {
+   "in_progress": "https://www.wald-michelbach.de/rathaus-und-politik/aktuelles/amtliche-bekanntmachungen/",
+   "in_force": "https://www.wald-michelbach.de/leben-und-wohnen/wohnen/bebauungsplaene-und-buerger-gis/",
+   "homepage": "http://www.wald-michelbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56856&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=484496,5482095,493617,5495717"
+  },
+  "Waldbrunn (Westerwald)": {
+   "in_progress": "https://www.waldbrunn.de/gewerbe-bauen/bauen/",
+   "in_force": "https://www.waldbrunn.de/gewerbe-bauen/bauen/",
+   "homepage": "https://www.waldbrunn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=433998,5592579,440900,5599176"
+  },
+  "Waldeck": {
+   "in_progress": null,
+   "in_force": null,
+   "homepage": "https://www.waldeck-stadt.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48655&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=495884,5668946,509124,5684763"
+  },
+  "Waldems": {
+   "in_progress": "https://gemeinde-waldems.de/information/bebauungsplaene-2/",
+   "in_force": "https://gemeinde-waldems.de/information/bebauungsplaene-2/",
+   "homepage": "https://www.gemeinde-waldems.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=449688,5563418,458050,5571748"
+  },
+  "Waldkappel": {
+   "in_progress": "https://www.waldkappel.de/wirtschaft-wohnen/wohnen-bauen/bebauungsplaene/im-verfahren/",
+   "in_force": "http://www.gdi-nordosthessen.de/de/viewer-bplan-waldkappel.html",
+   "homepage": "http://www.waldkappel.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41326&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=554171,5659104,567307,5671158"
+  },
+  "Waldsolms": {
+   "in_progress": "https://www.waldsolms.de/bauen-wohnen/laufende-bauleitplanverfahren/",
+   "in_force": "https://www.waldsolms.de/bauen-wohnen/rechtskraeftige-bebauungsplaene/",
+   "homepage": "https://www.waldsolms.de/",
+   "geoportal": null
+  },
+  "Walluf": {
+   "in_progress": "https://www.walluf.de/rathaus-politik/bauamt/bebauungsplaene-im-verfahren/",
+   "in_force": null,
+   "homepage": "https://www.walluf.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=56855&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=437512,5542285,440928,5546639"
+  },
+  "Wanfried": {
+   "in_progress": "https://www.wanfried.de/",
+   "in_force": "http://www.geoportal.hessen.de/portal/karten.html?WMC=1070",
+   "homepage": "https://www.wanfried.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41387&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=577231,5662981,586409,5674092"
+  },
+  "Wartenberg": {
+   "in_progress": "https://www.gemeinde-wartenberg.de/bauen/bauen/bauleitplanung.html",
+   "in_force": "https://www.gemeinde-wartenberg.de/bauen/bauen/bauleitplanung/bebauungsplaene.html",
+   "homepage": "http://www.gemeinde-wartenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=50736&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=529465,5602722,535488,5613441"
+  },
+  "Wehretal": {
+   "in_progress": "https://www.wehretal.de/bauleitplanung/liste",
+   "in_force": "https://www.wehretal.de/seite/558692/bebauuungspl%C3%A4ne.html",
+   "homepage": "https://www.wehretal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41442&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=563742,5662945,576162,5670572"
+  },
+  "Wehrheim": {
+   "in_progress": "https://www.wehrheim.de/rathaus-politik/aktuelles/oeffentliche-bekanntmachungen/",
+   "in_force": "https://geo01.hochtaunuskreis.net/portal/apps/webappviewer/index.html?id=75a0a239b4a94203817776a9d286733b&extent=944639.4808%2C64 91879.1143%2C963978.0489%2C6508370.4031%2C102100",
+   "homepage": "http://www.wehrheim.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=465851,5567281,475110,5578128"
+  },
+  "Weilburg": {
+   "in_progress": "https://www.weilburg.de/aktuelles/oeffentliche-bekanntmachungen",
+   "in_force": "https://www.geoportal.hessen.de/map?WMS=58189",
+   "homepage": "https://www.weilburg.de/de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=441178,5589047,455551,5596208"
+  },
+  "Weilmünster": {
+   "in_progress": "https://www.weilmuenster.de/bauen-und-umwelt/bauleitplanung/bebauungssplanverfahren.html",
+   "in_force": "https://www.weilmuenster.de/bauen-und-umwelt/bauleitplanung/bebauungsplan.html",
+   "homepage": "https://www.weilmünster.de",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=449619,5579849,462156,5592040"
+  },
+  "Weilrod": {
+   "in_progress": "https://www.weilrod.de/rathaus-politik/ortsrecht/bebauungsplaene/",
+   "in_force": "https://www.weilrod.de/rathaus-politik/ortsrecht/bebauungsplaene/",
+   "homepage": "https://www.weilrod.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=55218&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=451289,5569308,462029,5581841"
+  },
+  "Weimar an der Lahn": {
+   "in_progress": "https://www.gemeinde-weimar.de/bauen-wohnen/bauleitplanung.html",
+   "in_force": "https://gis.marburg-biedenkopf.de/project/bebauungsplaene_06534020/@480892.32,5621818.63,50000",
+   "homepage": "http://www.gemeinde-weimar.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52447&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=474286,5618348,484108,5629124"
+  },
+  "Weinbach": {
+   "in_progress": "https://www.gemeinde-weinbach.de/gemeinde-einrichtungen/aktuelles/",
+   "in_force": "http://www.gemeinde-weinbach.de/rathaus-politik/bebauungsplaene/",
+   "homepage": "https://www.gemeinde-weinbach.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=58188&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=445189,5582377,454003,5592265"
+  },
+  "Weiterstadt": {
+   "in_progress": "https://www.weiterstadt.de/verwaltung-service/aktuelles/oeffentlichkeitsbeteiligung-bei-bauleitplaenen/index.php",
+   "in_force": "https://www.weiterstadt.de/suche.php?we_objectID=1187&pid=0",
+   "homepage": "https://www.weiterstadt.de/",
+   "geoportal": null
+  },
+  "Weißenborn": {
+   "in_progress": null,
+   "in_force": "https://www.gdi-nordosthessen.de/de/viewer-bplan-weissenborn.html",
+   "homepage": "http://www.gemeinde-weissenborn.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41487&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=575148,5661117,582319,5665996"
+  },
+  "Wesertal": {
+   "in_progress": null,
+   "in_force": "https://geoportal.kassel.de/portal/apps/webappviewer/index.html?id=3cfa007504614f68a6b4373615e79e77&extent=529750.6024%2C5710926",
+   "homepage": "https://www.gemeinde-wesertal.de/",
+   "geoportal": null
+  },
+  "Wettenberg": {
+   "in_progress": "https://www.wettenberg.de/rathaus/bekanntmachungen-und-aktuelles.html",
+   "in_force": null,
+   "homepage": "http://www.wettenberg.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=57017&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=471556,5604784,478539,5616440"
+  },
+  "Wetter": {
+   "in_progress": "https://www.wetter-hessen.de/B%C3%BCrgerservice/Rathaus/Bauen-und-Wohnen/Bauleitpl%C3%A4ne-Wetter-Hessen-/Beteiligungsverfahren/",
+   "in_force": "https://www.wetter-hessen.de/B%C3%BCrgerservice/Rathaus/Bauen-und-Wohnen/Bauleitpl%C3%A4ne-Wetter-Hessen-/",
+   "homepage": "https://www.wetter-hessen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52462&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=471199,5633799,487763,5647508"
+  },
+  "Wetzlar": {
+   "in_progress": "https://www.wetzlar.de/bauleitplanung",
+   "in_force": "https://www.wetzlar.de/leben-in-wetzlar/planenbauenwohnen/Bebauungsplaene/bebauungsplaene.php",
+   "homepage": "http://www.wetzlar.de/",
+   "geoportal": null
+  },
+  "Wiesbaden": {
+   "in_progress": "https://www.o-sp.de/wiesbaden/verfahren",
+   "in_force": "https://www.o-sp.de/wiesbaden/verfahren",
+   "homepage": "http://www.wiesbaden.de/",
+   "geoportal": null
+  },
+  "Wildeck": {
+   "in_progress": "https://www.wildeck.de/bauen-wohnen/bauleitplanung/bebauungsplan-im-verfahren/",
+   "in_force": "https://www.wildeck.de/bauen-wohnen/bauleitplanung/bebauungsplan-rechtskraeftig/",
+   "homepage": "https://www.wildeck.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41837&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=562999,5640767,574807,5649907"
+  },
+  "Willingen": {
+   "in_progress": "https://www.rathaus-willingen.de/leben-in-willingen/bauen-wohnen/bauleitplanverfahren/",
+   "in_force": "https://www.gdi-nordhessen.de/de/viewer-bplan-willingen-upland.html",
+   "homepage": "https://www.rathaus-willingen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=48724&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=469061,5677316,484760,5688105"
+  },
+  "Willingshausen": {
+   "in_progress": "https://www.willingshausen.de/rathaus-politik/service-verwaltung/amtl-bekanntmachung/",
+   "in_force": "https://www.willingshausen.de/bauen-umwelt/bauen/bauleitplanung/",
+   "homepage": "https://www.willingshausen.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41535&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=509932,5629725,521581,5639551"
+  },
+  "Witzenhausen": {
+   "in_progress": "https://www.witzenhausen.eu/offentlichkeitsbeteiligung/",
+   "in_force": "https://www.witzenhausen.eu/bauleitplanung/",
+   "homepage": "https://www.witzenhausen.eu/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=41582&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=548862,5679552,566063,5695822"
+  },
+  "Wohratal": {
+   "in_progress": "https://www.wohratal.de/bauen-gewerbe/bebauungsplaene.html",
+   "in_force": "https://www.wohratal.de/bauen-gewerbe/bebauungsplaene.html",
+   "homepage": "http://www.wohratal.de/",
+   "geoportal": "https://www.geoportal.hessen.de/map?WMC=6772&LAYER[id]=52469&LAYER[visible]=1&LAYER[querylayer]=1&ZOOM=491506,5638538,498284,5646711"
+  },
+  "Wolfhagen": {
+   "in_progress": "https://wolfhagen.de/#amtliche-bekanntmachungen",
+   "in_force": "https://wolfhagen.de/stadtebauliche-planung",
+   "homepage": "http://www.wolfhagen.de/",
+   "geoportal": null
+  },
+  "Wächtersbach": {
+   "in_progress": "https://www.stadt-waechtersbach.de/rathaus/veroeffentlichungen/bauleitplanung/",
+   "in_force": "https://www.stadt-waechtersbach.de/wohnen/wohnen-bauen/bebauungsplaene-fnp/",
+   "homepage": "https://www.stadt-waechtersbach.de/",
+   "geoportal": null
+  },
+  "Wölfersheim": {
+   "in_progress": "https://www.woelfersheim.de/gemeinde-buergerservice/aktuelles/bauleitplanungen-bebauungsplaene/",
+   "in_force": "https://iwebgis.com/woelfersheim/online/",
+   "homepage": "https://www.woelfersheim.de/",
+   "geoportal": null
+  },
+  "Wöllstadt": {
+   "in_progress": "https://www.woellstadt.de/index_main.php?unid=2451&websiteid=normal",
+   "in_force": "https://www.woellstadt.de/cms.php?unid=2503&websiteid=normal&PHPSESSID=d7ca973b67fff6c9112eae8a9f1859a7",
+   "homepage": "http://www.woellstadt.de/",
+   "geoportal": null
+  },
+  "Zierenberg": {
+   "in_progress": "https://www.stadt-zierenberg.de/stadt-buergerservice/veroeffentlichungen/amtliche-bekanntmachungen/",
+   "in_force": "https://www.stadt-zierenberg.de/bauen-wirtschaft/bebauungsplaene/",
+   "homepage": "https://www.stadt-zierenberg.de/",
+   "geoportal": null
+  },
+  "Zwingenberg": {
+   "in_progress": "https://www.zwingenberg.de/de/aktuelles/bekanntmachungen/",
+   "in_force": "https://www.zwingenberg.de/de/cityweb/bebauungsplaene.php",
+   "homepage": "https://www.zwingenberg.de/",
+   "geoportal": null
+  }
+ }
+}

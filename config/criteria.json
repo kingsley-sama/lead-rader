@@ -1,0 +1,303 @@
+{
+  "_about": "Takoua's lead criteria from data/reference/Leads_evaluation.xlsx, plus German indicator patterns used by radar/classify.py to apply them. Regexes are case-insensitive. developer_categories are checked in order; the first match wins.",
+  "verdicts": {
+    "A": "A. Qualified - prioritize",
+    "B": "B. Qualified - verify first",
+    "C": "C. Commercial / lower priority",
+    "L": "L. Late stage - marketing started",
+    "D": "D. Developer unknown - research",
+    "E": "E. Outside criteria - keep and enrich",
+    "F": "F. Not qualified"
+  },
+  "type_priority": [
+    {
+      "priority": "P1",
+      "type": "multifamily residential for sale",
+      "pattern": "Eigentumswohnung|Mehrfamilienh|Geschosswohnungsbau|Wohnungsbau|Wohnbebauung|Wohneinheiten|Wohnungen"
+    },
+    {
+      "priority": "P1",
+      "type": "large residential development for sale",
+      "pattern": "Wohnquartier|Neubaugebiet|Wohngebiet|Stadtquartier"
+    },
+    {
+      "priority": "P1",
+      "type": "mixed-use with substantial residential",
+      "pattern": "gemischt|Mischgebiet|urbanes Gebiet|MU\\b|Quartier"
+    },
+    {
+      "priority": "P2",
+      "type": "luxury / premium residential",
+      "pattern": "Luxus|Premium|Penthouse|Villa"
+    },
+    {
+      "priority": "P2",
+      "type": "student housing / micro-living",
+      "pattern": "Studentenwohn|Studierendenwohn|Mikroapartment|Micro.?Living|Boardinghouse"
+    },
+    {
+      "priority": "P2",
+      "type": "senior / assisted living",
+      "pattern": "Seniorenwohn|betreutes Wohnen|Pflegeheim|Service.?Wohnen"
+    },
+    {
+      "priority": "P2",
+      "type": "large build-to-rent",
+      "pattern": "Mietwohnungsbau|Mietwohnungen|ausschließlich Miet"
+    },
+    {
+      "priority": "P3",
+      "type": "hotel / aparthotel",
+      "pattern": "Hotel|Aparthotel|Beherbergung"
+    },
+    {
+      "priority": "P3",
+      "type": "office",
+      "pattern": "Büro|Verwaltungsgebäude|Office"
+    },
+    {
+      "priority": "P3",
+      "type": "retail",
+      "pattern": "Einzelhandel|Nahversorg|Supermarkt|Lebensmittelmarkt|Fachmarkt"
+    },
+    {
+      "priority": "P3",
+      "type": "industrial / logistics",
+      "pattern": "Logistik|Gewerbegebiet|Industriegebiet|Lager"
+    }
+  ],
+  "size_priority": [
+    {
+      "min_units": 100,
+      "priority": "P1",
+      "treatment": "Highest priority"
+    },
+    {
+      "min_units": 50,
+      "priority": "P1",
+      "treatment": "High priority"
+    },
+    {
+      "min_units": 30,
+      "priority": "P2",
+      "treatment": "Good opportunity"
+    },
+    {
+      "min_units": 20,
+      "priority": "P2",
+      "treatment": "OK: assess developer and marketing budget"
+    },
+    {
+      "min_units": 10,
+      "priority": "P3",
+      "treatment": "OK: retain only where commercial potential is clear"
+    },
+    {
+      "min_units": 1,
+      "priority": "P4",
+      "treatment": "Exception only: particularly attractive and at least 100 m2"
+    }
+  ],
+  "drop_list": [
+    {
+      "code": "D1",
+      "label": "Public infrastructure",
+      "pattern": "Straßenbahn|Stadtbahn|U-Bahn|\\bICE\\b|Fernbahn|\\bBrücke\\b|Kläranlage|Umspannwerk|Radweg|Straßenausbau|Verkehrsfläche|Terminal|Höchstspannung|Stromtrasse|Erdkabel|Freileitung|Netzausbau|Rhein-Main-Link|Gasleitung|Fernwärmeleitung"
+    },
+    {
+      "code": "D2",
+      "label": "Public buildings for own use",
+      "pattern": "Schule|Schulstandort|Gymnasium|Kita|Kindertagesst|Universität|Hochschule|Campus der TH|Krankenhaus|Klinikum|Feuerwache|Rettungswache|Polizei|Rathaus|Verwaltungsgebäude der Stadt|Museum|Museen|Zentraldepot|Bibliothek|Stadtarchiv|Theater|Oper\\b|Sporthalle|Schwimmbad"
+    },
+    {
+      "code": "D3",
+      "label": "Corporate buildings for own use",
+      "pattern": "Firmenzentrale|Konzernzentrale|Hauptverwaltung|Erweiterung .{0,30}(Zentrale|Campus|Werk)|Eigennutzung|eigenen Bedarf|Betriebserweiterung"
+    },
+    {
+      "code": "D4",
+      "label": "Public open spaces and environmental projects",
+      "pattern": "Grünfläche|Grünzug|Grüngürtel|(?<![a-zäöüß])Park(anlage)?\\b|Spielplatz|Hochwasserschutz|Naturschutz|Ausgleichsfläche|Friedhof"
+    },
+    {
+      "code": "D5",
+      "label": "Planning and zoning changes without a development project",
+      "pattern": "Erhaltungssatzung|Gestaltungssatzung|Milieuschutz|Sicherung der|Steuerung von Vergnügungsstätten|Clubkultur|Einzelhandelssteuerung|Bestandssicherung"
+    },
+    {
+      "code": "D6",
+      "label": "Non-relevant commercial properties",
+      "pattern": "Autohaus|Tankstelle|Logistikzentrum|Logistikhalle|Industriehalle|Recyclinghof|Wertstoffhof"
+    },
+    {
+      "code": "D7",
+      "label": "Cancelled or withdrawn projects",
+      "pattern": "Aufhebung|Teilaufhebung|Einstellung des Verfahrens|eingestellt|zurückgezogen"
+    },
+    {
+      "code": "D8",
+      "label": "Projects below the minimum size",
+      "rule": "rental with fewer than 50 units, or for sale with less than 100 m2"
+    },
+    {
+      "code": "D9",
+      "label": "Duplicate projects",
+      "rule": "same development under a different document or name; set duplicate_of"
+    },
+    {
+      "code": "D10",
+      "label": "Completed developments",
+      "pattern": "fertiggestellt|bezugsfertig|vollständig vermarktet|ausverkauft"
+    }
+  ],
+  "conditional_exclusion": [
+    {
+      "characteristic": "publicly owned land",
+      "treatment": "watch",
+      "pattern": "städtische[nrs]? (Grundstück|Fläche)|im Eigentum der Stadt|Liegenschaft der Stadt|Erbbaurecht der Stadt"
+    },
+    {
+      "characteristic": "publicly funded residential",
+      "treatment": "watch",
+      "pattern": "öffentlich geförderte?n? Wohn|100 ?% gefördert|ausschließlich geförderte"
+    },
+    {
+      "characteristic": "municipal developer",
+      "treatment": "review",
+      "pattern": "städtische Wohnungs(bau)?gesellschaft|kommunale Wohnungs|Stadt als Vorhabenträger"
+    },
+    {
+      "characteristic": "public-private partnership",
+      "treatment": "review",
+      "pattern": "öffentlich-private Partnerschaft|ÖPP|PPP|städtebaulicher Vertrag mit der Stadt"
+    },
+    {
+      "characteristic": "subsidised housing",
+      "treatment": "keep",
+      "pattern": "geförderte Wohnungen|Sozialwohnung|mietpreisgebunden|EOF|Quote"
+    }
+  ],
+  "developer_categories": [
+    {
+      "category": "municipal housing company",
+      "verdict": "E",
+      "pattern": "^GAG\\b|GAG Immobilien|ABG Frankfurt|Nassauische Heimstätte|bauverein AG Darmstadt|GEWOFAG|GWG München|Münchner Wohnen|wbg Nürnberg|WBG Nürnberg|Wohnungsbaugesellschaft der Stadt|Stadtwerke"
+    },
+    {
+      "category": "housing cooperative",
+      "verdict": "E",
+      "pattern": "\\beG\\b|Genossenschaft|Erbbauverein|Bauverein|Spar- und Bauverein"
+    },
+    {
+      "category": "rental landlord",
+      "verdict": "E",
+      "pattern": "Vivawest|Vonovia|LEG Immobilien|Deutsche Wohnen|Heimstaden|Adler Group|TAG Immobilien|Grand City"
+    },
+    {
+      "category": "church / religious body",
+      "verdict": "F",
+      "pattern": "Erzbistum|Bistum|Kirche|Kirchen|Kirchenverband|Diakonie|Caritas|Diözese|Domkirche|Evangelisch|Katholisch"
+    },
+    {
+      "category": "public body",
+      "verdict": "F",
+      "pattern": "^Stadt |^Amt |Landeshauptstadt|Bezirksregierung|Land (NRW|Hessen|Bayern)|Bundesanstalt|BImA|Landschaftsverband|NRW\\.?URBAN|Amprion|TenneT|Netze? GmbH|Deutsche Bahn|DB Netz|Autobahn GmbH|Wissenschaftsstadt|Universitätsstadt|Kreisstadt|Hansestadt|^Gemeinde |^Landkreis|^Kreis |Magistrat|Eigenbetrieb|Bundesanstalt für Immobilienaufgaben|Freistaat|Servicebetrieb|\\bSÖR\\b|Staatliches Bauamt|Staatsbetrieb|Baureferat|Liegenschaftsamt"
+    },
+    {
+      "category": "owner-occupier",
+      "verdict": "F",
+      "pattern": "DEVK|Peek|Cloppenburg|Paxos|Ströer|Stroeer|Aldi|Lidl|REWE|Edeka|Kaufland|Flossbach|AQUALAND|Messe|TÜV|Siemens|BMW"
+    },
+    {
+      "category": "private person",
+      "verdict": "C",
+      "pattern": "^(Herr|Frau|Familie)\\b|Freiherr|Graf "
+    },
+    {
+      "category": "association / non-profit",
+      "verdict": "F",
+      "pattern": "\\be\\.\\s?V\\.|Sportgemeinschaft|Sportverein|Turnverein|Verein\\b|Stiftung\\b|gGmbH|Gemeinnützig|MÜNCHENSTIFT"
+    }
+  ],
+  "project_stages": [
+    {
+      "stage": 1,
+      "label": "Idea or framework plan",
+      "signal": "Rahmenplan|Masterplan|Machbarkeitsstudie|Wettbewerb ausgelobt",
+      "recheck_days": 30,
+      "action": "Watch"
+    },
+    {
+      "stage": 2,
+      "label": "Plan initiated (Aufstellungsbeschluss)",
+      "signal": "Aufstellungsbeschluss|Einleitung|Aufstellung",
+      "recheck_days": 30,
+      "action": "Watch; find the developer"
+    },
+    {
+      "stage": 3,
+      "label": "Early public participation",
+      "signal": "frühzeitige|Frühzeitige|Beteiligung der Öffentlichkeit gemäß § 3 Abs\\. 1",
+      "recheck_days": 7,
+      "action": "Enrich: developer, size"
+    },
+    {
+      "stage": 4,
+      "label": "Draft published (Offenlage)",
+      "signal": "Offenlage|Veröffentlichung im Internet|öffentliche Auslegung|§ 3 Abs\\. 2",
+      "recheck_days": 7,
+      "action": "Ready: reach out"
+    },
+    {
+      "stage": 5,
+      "label": "Plan adopted or permit granted",
+      "signal": "Satzungsbeschluss|rechtsverbindlich|in Kraft|Baugenehmigung erteilt|genehmigt",
+      "recheck_days": 30,
+      "action": "Reach out now if not yet contacted"
+    },
+    {
+      "stage": 6,
+      "label": "Marketing started",
+      "signal": "Vertriebsstart|Vermarktung|provisionsfrei|Kaufpreis",
+      "recheck_days": 30,
+      "action": "Late-stage pitch or drop"
+    },
+    {
+      "stage": 7,
+      "label": "Under construction or selling",
+      "signal": "Baubeginn|Spatenstich|Richtfest|im Bau",
+      "recheck_days": 90,
+      "action": "Referral and upsell only"
+    },
+    {
+      "stage": 8,
+      "label": "Completed",
+      "signal": "fertiggestellt|bezugsfertig|Schlüsselübergabe",
+      "recheck_days": null,
+      "action": "Archive"
+    }
+  ],
+  "required_fields": {
+    "_about": "What Takoua needs before a lead can be A or B. Missing ones become the lead's enrichment to-do list.",
+    "developer_name": "named private developer (Vorhabenträger / Investor / Projektentwickler)",
+    "developer_group": "parent group to contact, when the developer is a project company",
+    "developer_type": "category, so cooperatives, municipal, church, own-use and rental landlords can be filtered",
+    "units": "number of homes (not hotel rooms)",
+    "residential_share": "for mixed-use: whether housing is substantial",
+    "tenure": "for sale, rental or mixed",
+    "project_stage": "stage 1-8",
+    "last_activity_date": "latest dated step; older than 2022 means verify",
+    "marketing_status": "checked on portals and developer / project website",
+    "contact": "company email or phone from an Impressum or contact page, not a jobs page or fund service desk"
+  },
+  "review_rules_2026_11_10": {
+    "source": "Takoua's review of the 60 A-B leads (Leads_Evaluation_2026-11-10.xlsx)",
+    "late_stage": "Marketing live or sold / let out (with a sales page, listing or project page as proof), or permit granted and marketing live -> L. Late stage, not A or B. A late pitch at most.",
+    "under_construction": "Stage 7 (under construction) -> F, not a lead.",
+    "stale": "A-B lead whose last planning activity is 2023 or earlier -> flag 'stale', check whether still active before contact.",
+    "proof_not_marketed": "'not marketed' needs a project-specific search on the portals that found nothing; a city or news page cannot prove it. Otherwise 'unknown'.",
+    "proof_sold": "'sold / let out' and 'marketing live' need a listing, developer or project page; planning history, news about an old estate or a nearby expose do not count.",
+    "cancelled": "A source saying the project failed or was cancelled -> F D7, not 'sold / let out'.",
+    "contact_once": "One developer group with several leads is contacted once for all its projects."
+  }
+}

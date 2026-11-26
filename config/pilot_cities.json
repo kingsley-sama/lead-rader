@@ -1,0 +1,616 @@
+{
+  "_about": "The 5 pilot cities: the cities Takoua tested by hand, each ranked 1 or 2 in a priority-group-1 state (DACH_sources_by_state.xlsx). radar/crawl_pilot.py reads the sources; 'expected' lists her example projects, which a follow-up scrape should find. Access checked 2026-11-09.",
+  "cities": [
+    {
+      "key": "koeln",
+      "city": "Köln",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "crawled (pilot): 78 leads, reviewed by Takoua",
+      "takoua_notes": "Cologne pilot sources; participation portal is NRW-wide.",
+      "pipeline": "existing Cologne crawlers: crawl_koeln_index.py, crawl_koeln_portal.py, crawl_koeln_press.py, crawl_koeln_council.py, then build_leads.py",
+      "sources": [
+        {
+          "name": "Cologne planning index",
+          "url": "https://www.stadt-koeln.de/leben-in-koeln/planen-bauen/bebauungsplaene/index.html",
+          "adapter": "existing",
+          "access": "ok"
+        },
+        {
+          "name": "NRW participation portal (Köln)",
+          "url": "https://nw.bauleitplanung-online.de/plaene/koeln",
+          "adapter": "existing",
+          "access": "ok"
+        },
+        {
+          "name": "Cologne press releases",
+          "url": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/",
+          "adapter": "existing",
+          "access": "ok"
+        },
+        {
+          "name": "Cologne OParl API",
+          "url": "https://buergerinfo.stadt-koeln.de/oparl/system",
+          "adapter": "existing",
+          "access": "only reachable from a German IP (VPN)"
+        }
+      ],
+      "expected": [
+        {
+          "project": "Feldgärtenstraße in Köln-Niehl",
+          "developer": "BONAVA Wohnbau GmbH",
+          "units": "290-320",
+          "verdict": "A"
+        },
+        {
+          "project": "Neues Quartier Bickendorf",
+          "developer": "Instone Real Estate Development GmbH",
+          "units": "1600",
+          "verdict": "A"
+        }
+      ],
+      "enrichment_focus": "Re-run with the new classifier and marketing check; fix contact data; group leads by developer."
+    },
+    {
+      "key": "muenster",
+      "city": "Münster",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 5,
+      "status": "added 2026-11-17; NRW-wide participation portal does not cover this city (checked), so council papers via OParl",
+      "takoua_notes": "Not researched yet (sources spreadsheet, NRW tab).",
+      "sources": [
+        {
+          "name": "Münster council papers (OParl)",
+          "adapter": "oparl",
+          "access": "ok",
+          "url": "https://oparl.stadt-muenster.de/bodies/0001/papers",
+          "papers_url": "https://oparl.stadt-muenster.de/bodies/0001/papers",
+          "max_age_days": 730,
+          "max_files": 4,
+          "note": "OParl endpoint from the official directory (github.com/OParl/resources)."
+        }
+      ],
+      "expected": [],
+      "enrichment_focus": "Developer (Vorhabenträger in the Begründung / städtebaulicher Vertrag), units, marketing status."
+    },
+    {
+      "key": "wuppertal",
+      "city": "Wuppertal",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 8,
+      "status": "added 2026-11-17; NRW-wide participation portal does not cover this city (checked), so council papers via OParl",
+      "takoua_notes": "Not researched yet (sources spreadsheet, NRW tab).",
+      "sources": [
+        {
+          "name": "Wuppertal council papers (OParl)",
+          "adapter": "oparl",
+          "access": "ok",
+          "url": "https://oparl.wuppertal.de/oparl/bodies/0001/papers",
+          "papers_url": "https://oparl.wuppertal.de/oparl/bodies/0001/papers",
+          "max_age_days": 730,
+          "max_files": 4,
+          "note": "OParl endpoint from the official directory; not in Takoua's NRW list, added as a large NRW city with open council data."
+        }
+      ],
+      "expected": [],
+      "enrichment_focus": "Developer (Vorhabenträger in the Begründung / städtebaulicher Vertrag), units, marketing status."
+    },
+    {
+      "key": "frankfurt",
+      "city": "Frankfurt am Main",
+      "state": "Hessen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "crawled via planAS (plans in progress) + manual Amtsblatt drop",
+      "takoua_notes": "Amtsblatt 2026: limited projects but ok source; needs enrichment.",
+      "sources": [
+        {
+          "name": "Frankfurt planAS: development plans in progress",
+          "url": "https://planas.frankfurt.de/",
+          "ows_url": "https://planas.frankfurt.de/ows/bau_planungsrecht",
+          "adapter": "planas",
+          "layers": [
+            "bplan_iv"
+          ],
+          "access": "ok: the city's planning map is not behind the Cloudflare check. Plan search (/search/search?datasets=satzung) plus WMS GetFeatureInfo give number, title, status, Aufstellungsbeschluss and Offenlage dates. No developer or documents."
+        },
+        {
+          "name": "Frankfurt Amtsblatt 2026 (manual drop)",
+          "url": "https://frankfurt.de/service-und-rathaus/verwaltung/amtsblatt-der-stadt-frankfurt-am-main/amtsblaetter-2026",
+          "adapter": "manual",
+          "folder": "data/pilot/frankfurt/manual",
+          "access": "blocked: frankfurt.de and stvv.frankfurt.de serve a Cloudflare bot check (403). We do not bypass it. Download issues in a browser and drop the PDFs in the folder; AB2026_Nr_44.pdf is already there (from ClickUp)."
+        },
+        {
+          "name": "Frankfurt planning",
+          "url": "https://frankfurt.de/themen/planen-bauen-und-wohnen/planen",
+          "adapter": "none",
+          "access": "blocked (Cloudflare)"
+        },
+        {
+          "name": "Hessen state planning portal",
+          "url": "https://bauleitplanung.hessen.de/bebauungsplaene-in-hessen-a-z",
+          "adapter": "none",
+          "access": "reachable, but the municipality list is loaded by JavaScript; needs a closer look for an underlying data endpoint"
+        }
+      ],
+      "expected": [
+        {
+          "project": "VBL-Immobilien am Oeder Weg",
+          "developer": "abrdn Investments Deutschland AG (site bought from VBL, Aug 2025)",
+          "units": "34",
+          "stage": "demolition complete, completion end of 2027",
+          "notes": "Amtsblatt 2026 No. 44 only names the property in a council agenda item; developer, units and stage come from Takoua's web research, so the scrape should find it as a D lead to enrich"
+        }
+      ],
+      "enrichment_focus": "Developer and owner (Amtsblatt rarely names them), units, marketing status."
+    },
+    {
+      "key": "darmstadt",
+      "city": "Darmstadt",
+      "state": "Hessen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 2,
+      "status": "tested manually by Takoua; not scraped",
+      "takoua_notes": "Rich project pages with developer, units and plans (PDF).",
+      "sources": [
+        {
+          "name": "Darmstadt public participation (current + completed)",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.darmstadt.de/standort/stadtplanung/beteiligung-der-oeffentlichkeit",
+          "entry_urls": [
+            "https://www.darmstadt.de/standort/stadtplanung/beteiligung-der-oeffentlichkeit",
+            "https://www.darmstadt.de/standort/stadtplanung/beteiligung-der-oeffentlichkeit/abgeschlossene-beteiligung"
+          ],
+          "include": "/stadtplanung/beteiligung-der-oeffentlichkeit/(abgeschlossene-beteiligung/)?[a-z0-9-]+/?$",
+          "exclude": "/abgeschlossene-beteiligung/?$",
+          "follow_pdfs": true
+        },
+        {
+          "name": "Darmstadt various projects",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.darmstadt.de/standort/stadtplanung/verschiedene-projekte",
+          "entry_urls": [
+            "https://www.darmstadt.de/standort/stadtplanung/verschiedene-projekte"
+          ],
+          "include": "/stadtplanung/verschiedene-projekte/[a-z0-9-]+(/[a-z0-9-]+)?/?$",
+          "follow_pdfs": true
+        },
+        {
+          "name": "Darmstadt construction-site ticker",
+          "url": "https://www.darmstadt.de/leben/mobilitaet/baustellenticker",
+          "adapter": "none",
+          "access": "ok",
+          "note": "late-stage signal (stage 7); not crawled in the pilot"
+        }
+      ],
+      "expected": [
+        {
+          "project": "Vorhabenbezogener Bebauungsplan O 36",
+          "developer": "TARA GmbH",
+          "units": "37",
+          "notes": "6-storey + 3-storey buildings, supermarket, privately financed; ongoing procedure"
+        },
+        {
+          "project": "Neue Mitte Wixhausen",
+          "developer": "Kolb + Partner",
+          "notes": "residential, commercial, supermarket; construction expected 2027-2029"
+        },
+        {
+          "project": "Projekt Marienplatz",
+          "developer": null,
+          "notes": "completion March 2029; Ballwanz Immobilien already marketing -> drop (stage 6)"
+        }
+      ],
+      "enrichment_focus": "Marketing status (Marienplatz shows projects can already be marketed), tenure."
+    },
+    {
+      "key": "wiesbaden",
+      "city": "Wiesbaden",
+      "state": "Hessen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 3,
+      "status": "added 2026-11-17 from Takoua's Hessen order (sources spreadsheet); not tested by hand",
+      "takoua_notes": "State portal A-Z only.",
+      "sources": [
+        {
+          "name": "Wiesbaden plans in progress (o-sp.de)",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.o-sp.de/wiesbaden/verfahren",
+          "entry_urls": [
+            "https://www.o-sp.de/wiesbaden/verfahren"
+          ],
+          "entry_section": "<div class='PBPlanTypBox unfertig'>.*?</ul>",
+          "include": "/wiesbaden/plan\\?pid=\\d+$",
+          "follow_pdfs": true,
+          "note": "Found via the Hessen state planning portal index (bauleitplanung.hessen.de A-Z), which links each municipality's plans-in-progress page. The page also lists 539 plans already in force; entry_section keeps only the 19 in progress."
+        }
+      ],
+      "expected": [],
+      "enrichment_focus": "Developer (plan pages describe goals and procedure steps, rarely the developer), units, marketing status."
+    },
+    {
+      "key": "offenbach",
+      "city": "Offenbach am Main",
+      "state": "Hessen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 4,
+      "status": "added 2026-11-17 from Takoua's Hessen order (sources spreadsheet); not tested by hand",
+      "takoua_notes": "State portal A-Z only.",
+      "sources": [
+        {
+          "name": "Offenbach public display (Auslegung) notices",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.offenbach.de/auslage",
+          "entry_urls": [
+            "https://www.offenbach.de/auslage"
+          ],
+          "include": "/oeffentliche-bekanntmachungen/[^/]*(auslegung|bebauungsplan|information)[^/]*\\.php$",
+          "follow_pdfs": true,
+          "note": "Found via the Hessen state planning portal index (bauleitplanung.hessen.de A-Z), which links each municipality's plans-in-progress page."
+        }
+      ],
+      "expected": [],
+      "enrichment_focus": "Developer, units, marketing status."
+    },
+    {
+      "key": "hanau",
+      "city": "Hanau",
+      "state": "Hessen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 5,
+      "status": "added 2026-11-17 from Takoua's Hessen order (sources spreadsheet); not tested by hand",
+      "takoua_notes": "State portal A-Z only.",
+      "sources": [
+        {
+          "name": "Hanau plans in public participation",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.hanau.de/stadtentwicklung/bauleitplaene-im-beteiligungsverfahren/index.html",
+          "entry_urls": [
+            "https://www.hanau.de/stadtentwicklung/bauleitplaene-im-beteiligungsverfahren/index.html"
+          ],
+          "entry_is_project": true,
+          "include": "$^",
+          "follow_pdfs": true,
+          "note": "Found via the Hessen state planning portal index (bauleitplanung.hessen.de A-Z), which links each municipality's plans-in-progress page. The participation page itself carries each plan's PDFs."
+        },
+        {
+          "name": "Hanau urban development concepts",
+          "adapter": "none",
+          "access": "ok",
+          "url": "https://www.hanau.de/stadtentwicklung/konzepte_planungen/index.html",
+          "note": "Quarter projects (Pioneer Park, Lehrhöfer Park, Argonner Park, Quartiersentwicklung Bautz); not crawled yet"
+        }
+      ],
+      "expected": [],
+      "enrichment_focus": "Developer, units, marketing status."
+    },
+    {
+      "key": "muenchen",
+      "city": "München",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "tested manually by Takoua; not scraped",
+      "takoua_notes": "Amtsblatt has developer names and individual building-permit notices; marketing often already started (portal listings). More projects in the same source.",
+      "sources": [
+        {
+          "name": "München Amtsblatt",
+          "adapter": "gazette",
+          "access": "ok",
+          "url": "https://stadt.muenchen.de/infos/amtsblatt.html",
+          "link_text": "Amtsblatt (?P<issue>\\d+) vom (?P<date>\\d{1,2}\\. \\w+ \\d{4})",
+          "max_age_days": 365
+        },
+        {
+          "name": "München Transparent (OParl, council papers)",
+          "url": "https://www.muenchen-transparent.de/oparl/v1.0",
+          "adapter": "none",
+          "access": "ok",
+          "note": "unofficial OParl mirror of the city council; next source to add after the pilot run"
+        }
+      ],
+      "expected": [
+        {
+          "project": "Lauterer 18|24",
+          "developer": "KWAG",
+          "units": "49",
+          "stage": "under construction / active presales",
+          "notes": "marketing started -> late stage",
+          "source": "Amtsblatt 25 (10 Sept 2026)"
+        },
+        {
+          "project": "Holzwiesenstraße 31-33",
+          "developer": "Schrobenhauser",
+          "units": "13 private + 2 subsidised apartments + 4 terraced houses",
+          "notes": "marketing started",
+          "source": "Amtsblatt 22"
+        }
+      ],
+      "enrichment_focus": "Marketing status first: Takoua found both examples already on portals. Then units and tenure."
+    },
+    {
+      "key": "nuernberg",
+      "city": "Nürnberg",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 2,
+      "status": "tested manually by Takoua; not scraped",
+      "takoua_notes": "Plans available but developers rare: needs enrichment. Not the best project types.",
+      "sources": [
+        {
+          "name": "Nürnberg urban development: housing and commerce",
+          "adapter": "pages",
+          "access": "ok",
+          "url": "https://www.nuernberg.de/internet/stadtportal/stadtentwicklung_wohnen_gewerbe.html",
+          "entry_urls": [
+            "https://www.nuernberg.de/internet/stadtportal/stadtentwicklung_wohnen_gewerbe.html"
+          ],
+          "include_link_text": "^Weiterlesen$",
+          "follow_pdfs": true
+        },
+        {
+          "name": "Nürnberg Amtsblatt 2026 No. 17",
+          "adapter": "pdf_list",
+          "access": "ok",
+          "url": "https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_17_amtsblatt.pdf",
+          "pdf_urls": [
+            "https://www.nuernberg.de/imperia/md/zentral/dokumente/amtsblatt/2026_17_amtsblatt.pdf"
+          ],
+          "note": "projects but no developers; add more issues once the index page is located"
+        },
+        {
+          "name": "Nürnberg BISS planning information",
+          "url": "https://www.nuernberg.de/internet/stadtplanung/biss_info.html",
+          "adapter": "none",
+          "access": "ok"
+        },
+        {
+          "name": "Nürnberg geoportal development plans",
+          "url": "https://geoportal.nuernberg.de/masterportal/bebauungsplaene/",
+          "adapter": "none",
+          "access": "map application; not crawled"
+        }
+      ],
+      "expected": [
+        {
+          "project": "Quarter at the U3 terminal Gebersdorf",
+          "developer": "WBG Nürnberg Beteiligungs GmbH",
+          "notes": "city-owned land, 40% subsidised social housing -> outside criteria (E, municipal developer: review)"
+        },
+        {
+          "project": "Buch Süd",
+          "developer": "Coloured Fields GmbH + DVI; urban design Gehl Planning",
+          "notes": "public-private partnership, 30% subsidised -> review"
+        }
+      ],
+      "enrichment_focus": "Developer research (rarely named), public involvement check (municipal / PPP)."
+    },
+    {
+      "key": "duesseldorf",
+      "city": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 2,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "essen",
+      "city": "Essen",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 3,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "dortmund",
+      "city": "Dortmund",
+      "state": "Nordrhein-Westfalen",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 4,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "augsburg",
+      "city": "Augsburg",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 3,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "regensburg",
+      "city": "Regensburg",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 4,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "ingolstadt",
+      "city": "Ingolstadt",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 5,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "fuerth",
+      "city": "Fürth",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 6,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "erlangen",
+      "city": "Erlangen",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 7,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "wuerzburg",
+      "city": "Würzburg",
+      "state": "Bayern",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 8,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "stuttgart",
+      "city": "Stuttgart",
+      "state": "Baden-Württemberg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "karlsruhe",
+      "city": "Karlsruhe",
+      "state": "Baden-Württemberg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 2,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "mannheim",
+      "city": "Mannheim",
+      "state": "Baden-Württemberg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 4,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "berlin",
+      "city": "Berlin",
+      "state": "Berlin",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "hamburg",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 1,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "freiburg",
+      "city": "Freiburg im Breisgau",
+      "state": "Baden-Württemberg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 3,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    },
+    {
+      "key": "heidelberg",
+      "city": "Heidelberg",
+      "state": "Baden-Württemberg",
+      "country_code": "DE",
+      "state_priority_group": 1,
+      "city_rank_in_state": 5,
+      "status": "added 2026-11-19: news / developer discovery only (radar/discover_news.py). Big cities first to reach 150 leads, ahead of Takoua's Hessen order (decision by Kingsley, 19 Nov).",
+      "takoua_notes": "Not researched yet (sources spreadsheet).",
+      "sources": [],
+      "expected": [],
+      "enrichment_focus": "Official sources not yet added; leads come from news, land deals, planning reports and developer pages."
+    }
+  ]
+}
